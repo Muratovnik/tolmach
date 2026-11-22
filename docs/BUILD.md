@@ -16,7 +16,8 @@
   `Mono.Cecil.dll` и `Newtonsoft.Json.dll` 13.x. Ссылки на эти файлы заданы в `build/RuntimeReferences.props`.
 - Python 3.10+ для проверки данных.
 - Для выпуска: Python 3.11+, [uv](https://docs.astral.sh/uv/) и GitHub CLI 2.98+ с
-  правом записи в репозиторий. release-kit 0.33.0 закреплён в `.github/relkit.pyz`.
+  правом записи в репозиторий. Версию release-kit задаёт `.github/relkit.pyz`
+  (`python .github/relkit.pyz --version`).
 
 Зависимости разработки зафиксированы: Microsoft.NETFramework.ReferenceAssemblies 1.0.3,
 NUnit 3.14.0, NUnit3TestAdapter 4.6.0, Microsoft.NET.Test.Sdk 17.11.1 и Thunderstore
