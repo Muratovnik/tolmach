@@ -1,4 +1,4 @@
-# release-kit (.github/relkit.pyz) publication gate and release cycle. See README.md.
+# release-kit (.github/relkit.pin) publication gate and release cycle. See README.md.
 
 [exposure]
 betterleaks_config = ".betterleaks.toml"

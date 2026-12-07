@@ -16,8 +16,8 @@
   `Mono.Cecil.dll` и `Newtonsoft.Json.dll` 13.x. Ссылки на эти файлы заданы в `build/RuntimeReferences.props`.
 - Python 3.10+ для проверки данных.
 - Для выпуска: Python 3.11+, [uv](https://docs.astral.sh/uv/) и GitHub CLI 2.98+ с
-  правом записи в репозиторий. Версию release-kit задаёт `.github/relkit.pyz`
-  (`python .github/relkit.pyz --version`).
+  правом записи в репозиторий. Версию Release Kit задаёт `.github/relkit.pin`
+  (`./.github/relkit.ps1 --version`).
 
 Зависимости разработки зафиксированы: Microsoft.NETFramework.ReferenceAssemblies 1.0.3,
 NUnit 3.14.0, NUnit3TestAdapter 4.6.0, Microsoft.NET.Test.Sdk 17.11.1 и Thunderstore
@@ -190,8 +190,8 @@ push (см. [ниже](#хук-перед-push)).
    ```powershell
    $env:TOLMACH_GAME_PATH = 'C:\Program Files (x86)\Steam\steamapps\common\Valheim'
    $env:TOLMACH_PROFILE_PATH = "$env:APPDATA\com.kesomannen.gale\valheim\profiles\Default"
-   python .github/relkit.pyz release plan <версия>
-   python .github/relkit.pyz release run <версия> --publish --prepare --plan-hash <хеш>
+   ./.github/relkit.ps1 release plan <версия>
+   ./.github/relkit.ps1 release run <версия> --publish --prepare --plan-hash <хеш>
    ```
 
    `plan` показывает, что будет опубликовано, и печатает `Plan SHA-256` — его и нужно
@@ -233,32 +233,32 @@ push (см. [ниже](#хук-перед-push)).
 в `relkit.toml`). Перед каждым push хук проверяет публикуемые коммиты, в том числе по приватным
 правилам владельца: точным значениям и шаблонам, которым нельзя попадать в публичный
 репозиторий. Эти правила не хранятся в репозитории. Всю историю проверяют выпуск и
-`python .github/relkit.pyz audit --history --owner`. Хук также закрепляет хеши
-`relkit.toml`, `.betterleaks.toml` и `.github/relkit.pyz` и отказывает, если они
-изменились без его обновления.
+`./.github/relkit.ps1 audit --history --owner`. Хук также закрепляет хеши
+`relkit.toml`, конфигурации Betterleaks, закрепления версии и обёрток. Он
+останавливает push, если эти файлы изменились после проверки.
 
 В новом клоне:
 
 1. Укажите папку с приватными правилами владельца:
    `git config --local releasekit.privateRoot <папка>`.
 2. Посмотрите план установки и возьмите из него `plan_sha256`:
-   `python .github/relkit.pyz protect install --dry-run --json`.
+   `./.github/relkit.ps1 protect install --dry-run --json`.
 3. Установите хук и проверьте его:
 
    ```powershell
-   python .github/relkit.pyz protect install --plan-hash <plan_sha256>
-   python .github/relkit.pyz protect check
+   ./.github/relkit.ps1 protect install --plan-hash <plan_sha256>
+   ./.github/relkit.ps1 protect check
    ```
 
-После осознанной правки `relkit.toml`, `.betterleaks.toml` или обновления `relkit.pyz`
-обновите закреплённые хеши:
+После коммита с изменением охраняемых файлов проверьте план и закрепите
+подтверждённые хеши перед push:
 
 ```powershell
-python .github/relkit.pyz update --refresh-guard --dry-run
-python .github/relkit.pyz update --refresh-guard
-python .github/relkit.pyz protect check
+./.github/relkit.ps1 update --refresh-guard --dry-run --json
+./.github/relkit.ps1 update --refresh-guard --yes --plan-hash <plan_sha256>
+./.github/relkit.ps1 protect check
 ```
 
-До коммита то же можно проверить вручную: `python .github/relkit.pyz audit` проверяет
-рабочее дерево, `python .github/relkit.pyz audit --staged --owner` — индекс вместе с
+До коммита можно запустить аудит вручную: `./.github/relkit.ps1 audit` проверяет
+рабочее дерево, `./.github/relkit.ps1 audit --staged --owner` — индекс вместе с
 приватными правилами.
