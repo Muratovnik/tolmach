@@ -1,5 +1,15 @@
 # Изменения
 
+## [0.13.1](https://github.com/Muratovnik/tolmach/compare/v0.13.0...v0.13.1) (2026-12-13)
+
+### Highlights
+
+Tolmach быстрее загружается в профилях с большим количеством модов. При поиске строк для перевода он пропускает подробный разбор методов, которые не выводят текст на экран. ([af3e9d4](https://github.com/Muratovnik/tolmach/commit/af3e9d46d2e27c290e8564682f21735bca3e818b))
+
+### Bug Fixes
+
+- При первом запуске Valheim, пока игрок ещё не выбрал язык, Tolmach мог пропускать переводы модов с `LocalizeKey` и записывать в журнал предупреждение `NullReferenceException`. Теперь он добавляет переводы, когда игра подготовит словарь. ([e5eed5e](https://github.com/Muratovnik/tolmach/commit/e5eed5e6387b6e11292fcc905e8aa5238fde2ade))
+
 ## [0.13.0](https://github.com/Muratovnik/tolmach/compare/v0.12.0...v0.13.0) (2026-10-20)
 
 ### Highlights
