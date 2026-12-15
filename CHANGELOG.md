@@ -4,19 +4,19 @@
 
 ### Highlights
 
-Каталоги сверены с Valheim 1.0.32 и 28 обновлёнными модами. В Fertilizer переведены подсказки для ягод и роста лозы. GroupHUD использует свой русский перевод карточек и команд. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
+Каталоги сверены с Valheim 1.0.32 и 28 обновлёнными модами. В Fertilizer переведены подсказки для ягод и роста лозы. GroupHUD использует свой русский перевод карточек и команд. ([61f4e74](https://github.com/Muratovnik/tolmach/commit/61f4e747a35e64d310bae726cd4895fce0844134))
 
 ### Features
 
-- В консоли при запуске теперь одна сводка вместо отдельных предупреждений по каждому моду. Подробности остаются в `BepInEx/config/Tolmach.runtime.txt`. Если файл недоступен, Tolmach пишет их в журнал.
+- В консоли при запуске теперь одна сводка вместо отдельных предупреждений по каждому моду. Подробности остаются в `BepInEx/config/Tolmach.runtime.txt`. Если файл недоступен, Tolmach пишет их в журнал. ([f72018f](https://github.com/Muratovnik/tolmach/commit/f72018f6313fa2aeedf8b171435af41303987a21))
 - **Fertilizer:** добавлены строки «Рост» и «Ягоды» с названием костной муки. Обновлены ключи подкормки и сообщения «Уже подкормлено». ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
 - **Интерфейс:** переведены единицы времени и расстояния в GroupHUD, описание сочетаний клавиш в Configuration Manager и ожидание свёрнутой игры хоста без таймера в Network Performance System. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
 
 ### Bug Fixes
 
-- В Adventure Backpacks и Shield Me Bruh переведён индикатор загрузки политики конфиденциальности. Исправлены два предупреждения при запуске.
+- В Adventure Backpacks и Shield Me Bruh переведён индикатор загрузки политики конфиденциальности. Исправлены два предупреждения при запуске. ([bf9f3f7](https://github.com/Muratovnik/tolmach/commit/bf9f3f760a4a50bd4fcabf97ba09b9b27943563d))
 - При повторной загрузке словаря Tolmach восстанавливает недостающие описание навыка Fermenting и подписи кнопок Q, S и R в Quick Stack. Уже заданные переводы сохраняются. ([4eaa7c0](https://github.com/Muratovnik/tolmach/commit/4eaa7c0ecc0a4b3746eb2958d52e01ba610df989))
-- Обновлены привязки сообщений Adventure Backpacks, World Edit Commands и Infinity Hammer, кнопки сброса настроек и версий в предупреждениях Warfare и More World Locations. Убраны правила для отсутствующего в новой версии святилища испытаний. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
+- Обновлены привязки сообщений Adventure Backpacks, World Edit Commands и Infinity Hammer, кнопки сброса настроек и версий в предупреждениях Warfare и More World Locations. Убраны правила для отсутствующего в новой версии святилища испытаний. ([61f4e74](https://github.com/Muratovnik/tolmach/commit/61f4e747a35e64d310bae726cd4895fce0844134))
 
 ## [0.13.1](https://github.com/Muratovnik/tolmach/compare/v0.13.0...v0.13.1) (2026-12-13)
 
