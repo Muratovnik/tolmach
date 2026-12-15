@@ -1,7 +1,7 @@
 {
   "id": "More_World_Locations_AIO",
   "package": "warpalicious-More_World_Locations_AIO",
-  "version": "5.2.4",
+  "version": "5.2.7",
   "assembly": "More_World_Locations_AIO",
   "guids": [
     "warpalicious.More_World_Locations_AIO"
@@ -306,32 +306,32 @@
     }
   ],
   "sourceFiles": [
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/Common/LootManager.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/Forbidden_Catacombs/AltarDoor.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Shrines/Shrine.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Shrines/ShrineDB.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Shrines/ShrineUtils.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Shrines/StatusEffectDB.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Traders/BlacksmithStoneCanConsumeItemPatch.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Traders/BlacksmithStone_SE.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Traders/SkillBook_SE.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Utils/UpgradeWorldCommands.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Waystones/Waystone.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Waystones/WaystoneDB.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.Waystones/WaystoneUtils.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.YAML.warpalicious.More_World_Locations_Localization.yml",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO/Commands.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO/LocalKeys.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO/MWLCommands.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO/More_World_Locations_AIOPlugin.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO/PortInit.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO/PortUI.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/ServerSync/VersionCheck.cs",
-    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/il/More_World_Locations_AIO.il"
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/Common/LootManager.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/Forbidden_Catacombs/AltarDoor.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Shrines/Shrine.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Shrines/ShrineDB.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Shrines/ShrineUtils.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Shrines/StatusEffectDB.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Traders/BlacksmithStoneCanConsumeItemPatch.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Traders/BlacksmithStone_SE.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Traders/SkillBook_SE.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Utils/UpgradeWorldCommands.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Waystones/Waystone.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Waystones/WaystoneDB.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.Waystones/WaystoneUtils.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.YAML.warpalicious.More_World_Locations_Localization.yml",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO/Commands.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO/LocalKeys.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO/MWLCommands.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO/More_World_Locations_AIOPlugin.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO/PortInit.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO/PortUI.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/ServerSync/VersionCheck.cs",
+    "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/il/More_World_Locations_AIO.il"
   ],
   "notes": [
     "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен.",
-    "В 5.2.4 больше нет FortressTributeShrine. Подношения BFD_CryptKey и CD_kit_CryptKey по-прежнему используют отдельные описания.",
+    "В 5.2.7 нет FortressTributeShrine. Подношения BFD_CryptKey и CD_kit_CryptKey по-прежнему используют отдельные описания.",
     "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "namespaces": [
@@ -340,7 +340,7 @@
     "Forbidden_Catacombs",
     "Common"
   ],
-  "pluginVersion": "5.2.4",
+  "pluginVersion": "5.2.7",
   "literals": [
     {
       "type": "ServerSync.VersionCheck",
@@ -678,7 +678,7 @@
       "type": "More_World_Locations_AIO.RpcHandlers",
       "method": "RPC_More_World_Locations_AIO_Version",
       "values": {
-        "More_World_Locations_AIO Installed: 5.2.4\n Needed: ": "More_World_Locations_AIO: установлена версия 5.2.4\n Требуется: "
+        "More_World_Locations_AIO Installed: 5.2.7\n Needed: ": "More_World_Locations_AIO: установлена версия 5.2.7\n Требуется: "
       }
     }
   ],

@@ -1,8 +1,8 @@
 {
   "id": "Transmog",
   "package": "Alpus-Transmog",
-  "version": "3.3.0",
-  "pluginVersion": "3.3.0",
+  "version": "3.4.0",
+  "pluginVersion": "3.4.0",
   "assembly": "Transmog",
   "guids": [
     "Transmog"
@@ -28,10 +28,10 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/Alpus-Transmog-3.3.0/Transmog/Transmog/Transmog.cs",
-    "source-evidence/profile-updates/Alpus-Transmog-3.3.0/Transmog/Transmog/TransmogUI.cs",
-    "source-evidence/profile-updates/Alpus-Transmog-3.3.0/Transmog/Transmog/Helper.cs",
-    "source-evidence/profile-updates/Alpus-Transmog-3.3.0/Transmog.ldstr.il"
+    "source-evidence/profile-updates/Alpus-Transmog-3.4.0/Transmog/Transmog/Transmog.cs",
+    "source-evidence/profile-updates/Alpus-Transmog-3.4.0/Transmog/Transmog/TransmogUI.cs",
+    "source-evidence/profile-updates/Alpus-Transmog-3.4.0/Transmog/Transmog/Helper.cs",
+    "source-evidence/profile-updates/Alpus-Transmog-3.4.0/Transmog.ldstr.il"
   ],
   "notes": [
     "The mod ships RU-Transmog.json next to the DLL; Jotunn does not find it outside Translations/<Language>/, so the mod's own fallback loads it as Russian into its CustomLocalization (confirmed in LogOutput.log). All 28 keys have Russian, so no words are filled.",

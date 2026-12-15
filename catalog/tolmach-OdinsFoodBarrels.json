@@ -1,8 +1,8 @@
 {
   "id": "OdinsFoodBarrels",
   "package": "OdinPlus-OdinsFoodBarrels",
-  "version": "1.4.1",
-  "pluginVersion": "1.4.1",
+  "version": "1.4.2",
+  "pluginVersion": "1.4.2",
   "assembly": "OdinsFoodBarrels",
   "guids": [
     "gravebear.odinsfoodbarrels"
@@ -27,12 +27,12 @@
   "returns": [],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/OdinsFoodBarrels/OdinsFoodBarrelsPlugin.cs",
-    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/OdinsFoodBarrels/RestrictContainers.cs",
-    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/PieceManager/PiecePrefabManager.cs",
-    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/LocalizationManager/Localizer.cs",
-    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/OdinsFoodBarrels.translations.English.yml",
-    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/OdinsFoodBarrels.translations.Russian.yml",
+    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/OdinsFoodBarrels/OdinsFoodBarrelsPlugin.cs",
+    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/OdinsFoodBarrels/RestrictContainers.cs",
+    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/PieceManager/PiecePrefabManager.cs",
+    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/LocalizationManager/Localizer.cs",
+    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/OdinsFoodBarrels.translations.English.yml",
+    "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/OdinsFoodBarrels.translations.Russian.yml",
     "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.0/asset-labels.json"
   ],
   "notes": [

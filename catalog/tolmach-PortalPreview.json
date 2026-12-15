@@ -1,8 +1,8 @@
 {
   "id": "PortalPreview",
   "package": "Ivvty-PortalPreview",
-  "version": "1.5.6",
-  "pluginVersion": "1.5.6",
+  "version": "1.5.10",
+  "pluginVersion": "1.5.10",
   "assembly": "PortalPreview",
   "guids": [
     "ru.ivest.portalpreview"
@@ -450,16 +450,16 @@
   "returns": [],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/FrozenPortals.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/HardwareProfile.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/PortalCleanup.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/PortalPreviewPlugin.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/DestinationLighting.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/SnapshotUpdates.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/HardwareProfileSetting.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/HiddenGeometryMode.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/PreviewQuality.cs",
-    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview.il"
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/FrozenPortals.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/HardwareProfile.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/PortalCleanup.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/PortalPreviewPlugin.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/DestinationLighting.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/SnapshotUpdates.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/HardwareProfileSetting.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/HiddenGeometryMode.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/PreviewQuality.cs",
+    "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview.il"
   ],
   "notes": [
     "Перевод на границе вывода frozenportal: Terminal.AddString только в обработчике команды PortalPreview.FrozenPortals+<>c.<Initialize>b__* (в 1.5.6 — b__15_0). Внутренние _status/LastError/WaitReason, параметры команд, метаданные ConfigEntry и идентификаторы остаются исходными.",

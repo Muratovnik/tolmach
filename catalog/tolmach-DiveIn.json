@@ -1,8 +1,8 @@
 {
   "id": "DiveIn",
   "package": "sighsorry-Dive_In",
-  "version": "1.2.10",
-  "pluginVersion": "1.2.10",
+  "version": "1.2.12",
+  "pluginVersion": "1.2.12",
   "assembly": "DiveIn",
   "guids": [
     "sighsorry.DiveIn"
@@ -69,12 +69,12 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/DiveIn/ServerSyncModTemplate/DiveLocalization.cs",
-    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/DiveIn/ServerSyncModTemplate/ServerSyncModTemplatePlugin.cs",
-    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/DiveIn/ServerSyncModTemplate/FastSwimHud.cs",
-    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/DiveIn/ServerSyncModTemplate/PlayerDiveKeyHints.cs",
-    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/DiveIn/ServerSync/VersionCheck.cs",
-    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/il/DiveIn.il"
+    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/DiveIn/ServerSyncModTemplate/DiveLocalization.cs",
+    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/DiveIn/ServerSyncModTemplate/ServerSyncModTemplatePlugin.cs",
+    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/DiveIn/ServerSyncModTemplate/FastSwimHud.cs",
+    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/DiveIn/ServerSyncModTemplate/PlayerDiveKeyHints.cs",
+    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/DiveIn/ServerSync/VersionCheck.cs",
+    "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/il/DiveIn.il"
   ],
   "notes": [
     "The mod registers its four hint texts itself through DiveLocalization (Localization.AddWord on SetupLanguage) and already ships a Russian table, so the catalog adds no words.",

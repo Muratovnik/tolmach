@@ -1,8 +1,8 @@
 {
   "id": "ConfigurationManager",
   "package": "shudnal-ConfigurationManager",
-  "version": "1.1.27",
-  "pluginVersion": "1.1.27",
+  "version": "1.1.28",
+  "pluginVersion": "1.1.28",
   "assembly": "ConfigurationManager",
   "guids": [
     "_shudnal.ConfigurationManager"
@@ -383,15 +383,15 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager.csproj",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/ConfigFilesEditor.cs",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/ConfigSettingEntry.cs",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/ConfigSynchronizationInfo.cs",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/ConfigSynchronizationState.cs",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/ConfigurationManager.cs",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/SettingEditWindow.cs",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/SettingFieldDrawer.cs",
-    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/il/ConfigurationManager.il"
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager.csproj",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/ConfigFilesEditor.cs",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/ConfigSettingEntry.cs",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/ConfigSynchronizationInfo.cs",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/ConfigSynchronizationState.cs",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/ConfigurationManager.cs",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/SettingEditWindow.cs",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/SettingFieldDrawer.cs",
+    "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/il/ConfigurationManager.il"
   ],
   "notes": [
     "configTexts translates unchanged English interface defaults at ConfigEntry<string>.Value reads in named consumers. Custom values differing from those defaults remain unchanged at this adapter; config files, Bind defaults, ConfigDefinition sections/keys and setting IDs are not modified.",

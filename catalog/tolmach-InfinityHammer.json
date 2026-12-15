@@ -1,8 +1,8 @@
 {
   "id": "InfinityHammer",
   "package": "JereKuusela-Infinity_Hammer",
-  "version": "1.92.0",
-  "pluginVersion": "1.92",
+  "version": "1.98.0",
+  "pluginVersion": "1.98",
   "assembly": "InfinityHammer",
   "guids": [
     "infinity_hammer"
@@ -110,7 +110,7 @@
     },
     {
       "type": "InfinityHammer.HammerSelect+<>c",
-      "method": "<.ctor>b__4_1",
+      "method": "<.ctor>b__5_8",
       "values": {
         "Object not found.": "Объект не найден.",
         "Nothing is being hovered.": "Курсор не наведен на объект.",
@@ -215,7 +215,6 @@
       "method": ".ctor",
       "values": {
         "Players are not valid objects.": "Игроков выбирать нельзя.",
-        "Warning: ": "Внимание: ",
         "Prefab ": "Префаб ",
         " not found.": " не найден."
       }
@@ -236,28 +235,28 @@
     }
   ],
   "sourceFiles": [
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/Configuration.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/Hammer.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerBlueprintCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerGridCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerHelper.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerLocationCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerRoomCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerScaleCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerSelect.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/HammerZoomCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/InfinityHammer.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/LocationSelection.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/ObjectSelection.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/Position.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/RoomSelection.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/ScalingData.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/InitialData.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/ToolCmdCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/ToolCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/ToolSelection.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/ToolShapeCommand.cs",
-    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/il/InfinityHammer.il"
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/Configuration.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/Hammer.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerBlueprintCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerGridCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerHelper.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerLocationCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerRoomCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerScaleCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerSelect.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/HammerZoomCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/InfinityHammer.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/LocationSelection.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/ObjectSelection.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/Position.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/RoomSelection.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/ScalingData.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/InitialData.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/ToolCmdCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/ToolCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/ToolSelection.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/ToolShapeCommand.cs",
+    "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/il/InfinityHammer.il"
   ],
   "notes": [
     "English is hard-coded in InfinityHammer.dll; HammerHelper.Message and thrown InvalidOperationException messages go through Server Devcommands Helper.AddMessage/AddError, which prints to the console and as a top-left Character.Message (MessageType 1), so the literals cover messages of commands bound to building keys (select, move, zoom, grid, shape, tool).",

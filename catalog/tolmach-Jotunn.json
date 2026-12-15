@@ -1,8 +1,8 @@
 {
   "id": "Jotunn",
   "package": "ValheimModding-Jotunn",
-  "version": "2.30.2",
-  "pluginVersion": "2.30.2",
+  "version": "2.30.3",
+  "pluginVersion": "2.30.3",
   "assembly": "Jotunn",
   "guids": [
     "com.jotunn.jotunn"
@@ -135,10 +135,10 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/localization/a/ValheimModding-Jotunn/Jotunn.Utils/ModCompatibility.cs",
-    "source-evidence/localization/a/ValheimModding-Jotunn/Jotunn.Managers/SkillManager.cs",
-    "source-evidence/localization/a/ValheimModding-Jotunn/Jotunn.Utils/UndoActions.cs",
-    "source-evidence/localization/a/ValheimModding-Jotunn/Jotunn.Managers/UndoManager.cs"
+    "source-evidence/profile-updates/ValheimModding-Jotunn-2.30.3/Jotunn.Utils/ModCompatibility.cs",
+    "source-evidence/profile-updates/ValheimModding-Jotunn-2.30.3/Jotunn.Managers/SkillManager.cs",
+    "source-evidence/profile-updates/ValheimModding-Jotunn-2.30.3/Jotunn.Utils/UndoActions.cs",
+    "source-evidence/profile-updates/ValheimModding-Jotunn-2.30.3/Jotunn.Managers/UndoManager.cs"
   ],
   "notes": [
     "Английский текст взят из кода и ресурсов этой версии мода; русский перевод собственный.",

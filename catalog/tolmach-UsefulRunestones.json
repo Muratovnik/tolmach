@@ -1,7 +1,7 @@
 {
   "id": "UsefulRunestones",
   "package": "sighsorry-UsefulRunestones",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "assembly": "UsefulRunestones",
   "guids": [
     "sighsorry.UsefulRunestones"
@@ -47,7 +47,7 @@
   "returns": [],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/localization/d/sighsorry-UsefulRunestones-proj/UsefulRunestones/UsefulRunestonesPlugin.cs"
+    "source-evidence/profile-updates/sighsorry-UsefulRunestones-1.0.4/UsefulRunestones/UsefulRunestonesPlugin.cs"
   ],
   "notes": [
     "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен."
@@ -55,7 +55,7 @@
   "namespaces": [
     "UsefulRunestones"
   ],
-  "pluginVersion": "1.0.3",
+  "pluginVersion": "1.0.4",
   "mapLabels": {
     "Haldor": "Хальдор",
     "Hildir_camp": "Лагерь Хильдир",

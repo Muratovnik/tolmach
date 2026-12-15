@@ -1,8 +1,8 @@
 {
   "id": "ShieldMeBruh",
   "package": "Vapok-ShieldMeBruh",
-  "version": "2.1.6",
-  "pluginVersion": "2.1.6",
+  "version": "2.1.10",
+  "pluginVersion": "2.1.10",
   "assembly": "ShieldMeBruh",
   "guids": [
     "vapok.mods.shieldmebruh"
@@ -19,13 +19,13 @@
   "returns": [],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/ShieldMeBruh/ShieldMeBruh.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashLocalization.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashModalComponent.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashGamepadController.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/CyberTooltipTrigger.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/resources/ShieldMeBruh.Translations.English.json",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/il/ShieldMeBruh.il"
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/ShieldMeBruh/ShieldMeBruh/ShieldMeBruh.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashLocalization.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashModalComponent.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashGamepadController.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/ShieldMeBruh/Vapok.Common.Managers.Splash/CyberTooltipTrigger.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/resources/ShieldMeBruh.Translations.English.json",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/il/ShieldMeBruh.il"
   ],
   "notes": [
     "The only player-facing text is the shared Vapok startup splash: SplashLocalization already carries the mod's own Russian, so this covers the hard-coded rest; the embedded English translation table is empty.",

@@ -1,8 +1,8 @@
 {
   "id": "MyLittleUI",
   "package": "shudnal-MyLittleUI",
-  "version": "1.2.34",
-  "pluginVersion": "1.2.34",
+  "version": "1.2.35",
+  "pluginVersion": "1.2.35",
   "assembly": "MyLittleUI",
   "guids": [
     "shudnal.MyLittleUI"
@@ -1475,9 +1475,9 @@
   "literals": [],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.34/MyLittleUI/MyLittleUI/MyLittleUI.cs",
-    "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.34/MyLittleUI/MyLittleUI/InfoBlocks.cs",
-    "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.34/MyLittleUI.ldstr.il"
+    "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.35/MyLittleUI/MyLittleUI/MyLittleUI.cs",
+    "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.35/MyLittleUI/MyLittleUI/InfoBlocks.cs",
+    "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.35/MyLittleUI.ldstr.il"
   ],
   "notes": [
     "Almost all player text is vanilla $tokens passed to Localization.Localize; only the mod's own English is here.",

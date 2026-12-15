@@ -24,19 +24,19 @@
     {
       "id": "AdventureBackpacks",
       "package": "Vapok-AdventureBackpacks",
-      "version": "2.4.7",
+      "version": "2.4.12",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7",
+      "source_root": "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12",
       "binary_identities": [
         {
-          "mod": "Vapok-AdventureBackpacks-2.4.7",
+          "mod": "Vapok-AdventureBackpacks-2.4.12",
           "enabled": true,
           "profile_path": "BepInEx/plugins/Vapok-AdventureBackpacks/AdventureBackpacks.dll",
-          "size": 12647936,
-          "sha256": "107261dbe575a470a54429e53888c7274e4389ead1e919bd4080741313b23ad1"
+          "size": 12654080,
+          "sha256": "110e8a893db78d6c7bc1ef1e9a1f872160b586605634377922632887d3549b1a"
         }
       ],
-      "previous_version": "2.4.5",
+      "previous_version": "2.4.7",
       "archived_version": "2.2.0"
     },
     {
@@ -94,19 +94,19 @@
     {
       "id": "AsyncSave",
       "package": "MidnightMods-AsyncSave",
-      "version": "0.7.0",
+      "version": "0.9.0",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/MidnightMods-AsyncSave-0.7.0",
+      "source_root": "source-evidence/profile-updates/MidnightMods-AsyncSave-0.9.0",
       "binary_identities": [
         {
-          "mod": "MidnightMods-AsyncSave-0.7.0",
+          "mod": "MidnightMods-AsyncSave-0.9.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/MidnightMods-AsyncSave/AsyncSave.dll",
-          "size": 89600,
-          "sha256": "230bf27a45d53b6e97bfc4c3aaa119530ebc4c3aeae4e5a9937858cc9dfe3f73"
+          "size": 113152,
+          "sha256": "d107dad7cd4f2f31d7148db2a14b53f053bc861b03c91ff9e8049372d50c17c5"
         }
       ],
-      "previous_version": "0.6.1",
+      "previous_version": "0.7.0",
       "archived_version": "0.6.0"
     },
     {
@@ -474,19 +474,19 @@
     {
       "id": "ConfigurationManager",
       "package": "shudnal-ConfigurationManager",
-      "version": "1.1.27",
+      "version": "1.1.28",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27",
+      "source_root": "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28",
       "binary_identities": [
         {
-          "mod": "shudnal-ConfigurationManager-1.1.27",
+          "mod": "shudnal-ConfigurationManager-1.1.28",
           "enabled": true,
           "profile_path": "BepInEx/plugins/shudnal-ConfigurationManager/ConfigurationManager.dll",
           "size": 189952,
-          "sha256": "99f6e20e004050b6cd997a10baeb1b78308e919cda21c52192b8ba67d68856dd"
+          "sha256": "63ae91aaa4e44e231dbc297509f3d2172d079bd50a49b82fbc37d8215ee2720d"
         }
       ],
-      "previous_version": "1.1.25",
+      "previous_version": "1.1.27",
       "license": {
         "package_readme": "GPLv3 stated in exact installed README",
         "package_readme_source": {
@@ -572,19 +572,19 @@
     {
       "id": "DiveIn",
       "package": "sighsorry-Dive_In",
-      "version": "1.2.10",
+      "version": "1.2.12",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10",
+      "source_root": "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12",
       "binary_identities": [
         {
-          "mod": "sighsorry-Dive_In-1.2.10",
+          "mod": "sighsorry-Dive_In-1.2.12",
           "enabled": true,
           "profile_path": "BepInEx/plugins/sighsorry-Dive_In/DiveIn.dll",
           "size": 482816,
-          "sha256": "a7794b713829d4d7ef781d8bc396a64dc1858e1c669c142d8afa7d6cffaa465c"
+          "sha256": "3b9b6b1e0565e9c82c2a97ef0cd0a59b3df1bdea93907ae18486704450d8b4f4"
         }
       ],
-      "previous_version": "1.2.6",
+      "previous_version": "1.2.10",
       "archived_version": "1.2.6"
     },
     {
@@ -700,19 +700,19 @@
     {
       "id": "EquipmentAndQuickSlots",
       "package": "RandyKnapp-EquipmentAndQuickSlots",
-      "version": "3.2.1",
+      "version": "3.2.3",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.1",
+      "source_root": "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.3",
       "binary_identities": [
         {
-          "mod": "RandyKnapp-EquipmentAndQuickSlots-3.2.1",
+          "mod": "RandyKnapp-EquipmentAndQuickSlots-3.2.3",
           "enabled": true,
           "profile_path": "BepInEx/plugins/RandyKnapp-EquipmentAndQuickSlots/EquipmentAndQuickSlots.dll",
-          "size": 672768,
-          "sha256": "5aa81fe0fff3e5062a818e4d762e040dd3860d9af1b374220ca945ee3defefe0"
+          "size": 674304,
+          "sha256": "71793a5b8eb8287ff1da4e90223cb0446438b6ff8dfc580a305c2a28d5deb59b"
         }
       ],
-      "previous_version": "3.1.3",
+      "previous_version": "3.2.1",
       "archived_version": "3.1.3"
     },
     {
@@ -953,19 +953,19 @@
     {
       "id": "InfinityHammer",
       "package": "JereKuusela-Infinity_Hammer",
-      "version": "1.92.0",
+      "version": "1.98.0",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0",
+      "source_root": "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0",
       "binary_identities": [
         {
-          "mod": "JereKuusela-Infinity_Hammer-1.92.0",
+          "mod": "JereKuusela-Infinity_Hammer-1.98.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/JereKuusela-Infinity_Hammer/InfinityHammer.dll",
-          "size": 392704,
-          "sha256": "fa4037133f17553e3ae378a02e51efc336adf77933f1d5be4bf4bdf982a272b9"
+          "size": 441344,
+          "sha256": "f71a3d3b5f0407a3cfa224e1b6ff6bd6b383c6799111491374446d4112d24163"
         }
       ],
-      "previous_version": "1.90.0",
+      "previous_version": "1.92.0",
       "archived_version": "1.85.0"
     },
     {
@@ -988,18 +988,20 @@
     {
       "id": "Jotunn",
       "package": "ValheimModding-Jotunn",
-      "version": "2.30.2",
-      "status_in_archive": "ru_present",
-      "source_root": "source-evidence/localization/a/ValheimModding-Jotunn",
+      "version": "2.30.3",
+      "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
+      "source_root": "source-evidence/profile-updates/ValheimModding-Jotunn-2.30.3",
       "binary_identities": [
         {
-          "mod": "ValheimModding-Jotunn-2.30.2",
+          "mod": "ValheimModding-Jotunn-2.30.3",
           "enabled": true,
           "profile_path": "BepInEx/plugins/ValheimModding-Jotunn/Jotunn.dll",
-          "size": 526336,
-          "sha256": "9509221046842a70f94b98bab4cb41005dee026823a7a79345829ed46a30f796"
+          "size": 526848,
+          "sha256": "14ec62013295ba8c7f01fd4548b4fbccfd7c3947feb1b1a813f291ec384c72ec"
         }
-      ]
+      ],
+      "previous_version": "2.30.2",
+      "archived_version": "2.30.2"
     },
     {
       "id": "LocationPlacementAccelerator",
@@ -1070,20 +1072,20 @@
     {
       "id": "More_World_Locations_AIO",
       "package": "warpalicious-More_World_Locations_AIO",
-      "version": "5.2.4",
+      "version": "5.2.7",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4",
+      "source_root": "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7",
       "binary_identities": [
         {
-          "mod": "warpalicious-More_World_Locations_AIO-5.2.4",
+          "mod": "warpalicious-More_World_Locations_AIO-5.2.7",
           "enabled": true,
           "profile_path": "BepInEx/plugins/warpalicious-More_World_Locations_AIO/More_World_Locations_AIO.dll",
-          "size": 60894720,
-          "sha256": "b5ebfb163256b1699531ab8355be1e2f2a757f12686e3eb139145ffd55cdf354"
+          "size": 10003456,
+          "sha256": "12a592804706bd0ff2812fd99622ebb792c41a3666f6ae71369677546d7766bc"
         }
       ],
       "archived_version": "5.1.4",
-      "previous_version": "5.2.2"
+      "previous_version": "5.2.4"
     },
     {
       "id": "MoveBuildPieces",
@@ -1105,37 +1107,37 @@
     {
       "id": "MyLittleUI",
       "package": "shudnal-MyLittleUI",
-      "version": "1.2.34",
+      "version": "1.2.35",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.34",
+      "source_root": "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.35",
       "binary_identities": [
         {
-          "mod": "shudnal-MyLittleUI-1.2.34",
+          "mod": "shudnal-MyLittleUI-1.2.35",
           "enabled": true,
           "profile_path": "BepInEx/plugins/shudnal-MyLittleUI/MyLittleUI.dll",
           "size": 319488,
-          "sha256": "bf5cdbcc4683ca77f5c05e51d246d06a0d754d2f0d76b54a029076c87c3f3084"
+          "sha256": "d3dc94ceeb7a45ea9a1671e666bc20f4557a3326dbb15a6a4b4745894346bd90"
         }
       ],
-      "previous_version": "1.2.31",
+      "previous_version": "1.2.34",
       "archived_version": "1.2.26"
     },
     {
       "id": "NetworkPerformanceSystem",
       "package": "MidnightMods-NetworkPerformanceSystem",
-      "version": "1.18.2",
+      "version": "1.19.0",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.2",
+      "source_root": "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.19.0",
       "binary_identities": [
         {
-          "mod": "MidnightMods-NetworkPerformanceSystem-1.18.2",
+          "mod": "MidnightMods-NetworkPerformanceSystem-1.19.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/MidnightMods-NetworkPerformanceSystem/NetworkPerformanceSystem.dll",
-          "size": 563200,
-          "sha256": "ff3aef13af1086f72aaa913af994146a0f15641c53344850ea167a26de6015c4"
+          "size": 562688,
+          "sha256": "75c075d5462bd5bfd5ef2b99383d72415aa9e53c5be7128e7edeace3e2b0e302"
         }
       ],
-      "previous_version": "1.18.0",
+      "previous_version": "1.18.2",
       "archived_version": "1.17.0"
     },
     {
@@ -1162,19 +1164,19 @@
     {
       "id": "OdinsFoodBarrels",
       "package": "OdinPlus-OdinsFoodBarrels",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1",
+      "source_root": "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2",
       "binary_identities": [
         {
-          "mod": "OdinPlus-OdinsFoodBarrels-1.4.1",
+          "mod": "OdinPlus-OdinsFoodBarrels-1.4.2",
           "enabled": true,
           "profile_path": "BepInEx/plugins/OdinPlus-OdinsFoodBarrels/OdinsFoodBarrels.dll",
-          "size": 5412352,
-          "sha256": "6309555153faf620b8c712e42b1974ad4149c5b1fd25c0e362d048faf58b8bf2"
+          "size": 5410304,
+          "sha256": "aa2b9e51b77780169b138ae903b765a4e786ee967645ec52e20b507a99decc24"
         }
       ],
-      "previous_version": "1.4.0",
+      "previous_version": "1.4.1",
       "archived_version": "1.4.0"
     },
     {
@@ -1283,20 +1285,20 @@
     {
       "id": "PortalPreview",
       "package": "Ivvty-PortalPreview",
-      "version": "1.5.6",
+      "version": "1.5.10",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6",
+      "source_root": "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10",
       "binary_identities": [
         {
-          "mod": "Ivvty-PortalPreview-1.5.6",
+          "mod": "Ivvty-PortalPreview-1.5.10",
           "enabled": true,
           "profile_path": "BepInEx/plugins/Ivvty-PortalPreview/PortalPreview.dll",
-          "size": 747008,
-          "sha256": "e5469fd42f75e25d5462f4ff54b51012087ca5b39a82b930337542b2d58339d7"
+          "size": 754176,
+          "sha256": "364f8ab0f28dcb6c4cc9f49daace8ef6dd0bf346ed3ec77d768f16486f1fe3dc"
         }
       ],
       "archived_version": "1.2.0",
-      "previous_version": "1.5.1"
+      "previous_version": "1.5.6"
     },
     {
       "id": "QuickStackStore",
@@ -1436,37 +1438,37 @@
     {
       "id": "ServerDevcommands",
       "package": "JereKuusela-Server_devcommands",
-      "version": "1.116.0",
+      "version": "1.120.0",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0",
+      "source_root": "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.120.0",
       "binary_identities": [
         {
-          "mod": "JereKuusela-Server_devcommands-1.116.0",
+          "mod": "JereKuusela-Server_devcommands-1.120.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/JereKuusela-Server_devcommands/ServerDevcommands.dll",
-          "size": 577536,
-          "sha256": "b46293c38a8928ae86cee5f2d5607b74822a39fac689f8ddec75fa6971fc9f5f"
+          "size": 605696,
+          "sha256": "3aac8fe109f7e81a2456d966edcf3fb1a369d8a02e208593f6f6b8d7ae5e422b"
         }
       ],
-      "previous_version": "1.115.0",
+      "previous_version": "1.116.0",
       "archived_version": "1.115.0"
     },
     {
       "id": "ShieldMeBruh",
       "package": "Vapok-ShieldMeBruh",
-      "version": "2.1.6",
+      "version": "2.1.10",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6",
+      "source_root": "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10",
       "binary_identities": [
         {
-          "mod": "Vapok-ShieldMeBruh-2.1.6",
+          "mod": "Vapok-ShieldMeBruh-2.1.10",
           "enabled": true,
           "profile_path": "BepInEx/plugins/Vapok-ShieldMeBruh/ShieldMeBruh.dll",
-          "size": 613376,
-          "sha256": "0a5cd93b654266c4f671d1b70f12a399b8b34ae4e6f44e147e3101ce29c7f348"
+          "size": 613888,
+          "sha256": "deb88c15243c5b41b12909fb3ce450550840a1f55fed20edaf9d7bf895aefcaf"
         }
       ],
-      "previous_version": "2.1.5",
+      "previous_version": "2.1.6",
       "archived_version": "2.1.5"
     },
     {
@@ -1676,19 +1678,19 @@
     {
       "id": "Transmog",
       "package": "Alpus-Transmog",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/Alpus-Transmog-3.3.0",
+      "source_root": "source-evidence/profile-updates/Alpus-Transmog-3.4.0",
       "binary_identities": [
         {
-          "mod": "Alpus-Transmog-3.3.0",
+          "mod": "Alpus-Transmog-3.4.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/Alpus-Transmog/Transmog.dll",
-          "size": 36352,
-          "sha256": "0f98d97c6172d8086bbb1ed41665de20b16875fb28816d862b89c787defd4744"
+          "size": 38400,
+          "sha256": "4bfb740f9bc6b36ce5173cf17e98bb7210606ae6653eaf030916fa6c5f94130c"
         }
       ],
-      "previous_version": "3.2.0",
+      "previous_version": "3.3.0",
       "archived_version": "3.2.0"
     },
     {
@@ -1710,21 +1712,21 @@
     {
       "id": "UpgradeWorld",
       "package": "JereKuusela-Upgrade_World",
-      "version": "1.87.0",
+      "version": "1.90.0",
       "pluginVersion": "1.84",
       "assembly": "UpgradeWorld",
       "guids": [
         "upgrade_world"
       ],
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/JereKuusela-Upgrade_World-1.87.0",
+      "source_root": "source-evidence/profile-updates/JereKuusela-Upgrade_World-1.90.0",
       "binary_identities": [
         {
-          "mod": "JereKuusela-Upgrade_World-1.87.0",
+          "mod": "JereKuusela-Upgrade_World-1.90.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/JereKuusela-Upgrade_World/UpgradeWorld.dll",
-          "size": 236544,
-          "sha256": "7d2feba5e7222218ff4bab809ebcbe00bc4f719dbb6db644db46cbf9cb5ada77"
+          "size": 243200,
+          "sha256": "54e5bbbeb42d27d0e72d00a4496df964095c5813f0d2dd40f1c31f7637d1c44e"
         }
       ],
       "sourceFiles": [
@@ -1735,23 +1737,25 @@
       ],
       "audit_scope": "All extracted C# searched for display/localization/message sinks; owner code and relevant callers inspected. No arbitrary F1 config translation; no claim of full runtime compatibility.",
       "archived_version": "1.83.0",
-      "previous_version": "1.86.0"
+      "previous_version": "1.87.0"
     },
     {
       "id": "UsefulRunestones",
       "package": "sighsorry-UsefulRunestones",
-      "version": "1.0.3",
-      "status_in_archive": "missing",
-      "source_root": "source-evidence/localization/d/sighsorry-UsefulRunestones-proj",
+      "version": "1.0.4",
+      "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
+      "source_root": "source-evidence/profile-updates/sighsorry-UsefulRunestones-1.0.4",
       "binary_identities": [
         {
-          "mod": "sighsorry-UsefulRunestones-1.0.3",
+          "mod": "sighsorry-UsefulRunestones-1.0.4",
           "enabled": true,
           "profile_path": "BepInEx/plugins/sighsorry-UsefulRunestones/UsefulRunestones.dll",
           "size": 392192,
-          "sha256": "32f0c32fc3871e82e5d82591c7cdea47a0973bb5c1ba373d6191f9ba6e54235e"
+          "sha256": "bc0ee73deec83d2440cff0f473cfbc0925b683ed16fa1470fe14949716921622"
         }
-      ]
+      ],
+      "previous_version": "1.0.3",
+      "archived_version": "1.0.3"
     },
     {
       "id": "Valheim",
@@ -1773,19 +1777,19 @@
     {
       "id": "ValheimCommunityPatch",
       "package": "MidnightMods-ValheimCommunityPatch",
-      "version": "0.46.0",
+      "version": "0.51.0",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/MidnightMods-ValheimCommunityPatch-0.46.0",
+      "source_root": "source-evidence/profile-updates/MidnightMods-ValheimCommunityPatch-0.51.0",
       "binary_identities": [
         {
-          "mod": "MidnightMods-ValheimCommunityPatch-0.46.0",
+          "mod": "MidnightMods-ValheimCommunityPatch-0.51.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/MidnightMods-ValheimCommunityPatch/ValheimCommunityPatch.dll",
-          "size": 561664,
-          "sha256": "1717002e681bc9b2de356a6891ea52a88372f781932c66a75cd9e24f86e0b21a"
+          "size": 591872,
+          "sha256": "c744e13fce5d0684021ba4b4c4b0ba6f6d0d301588f483719e1cf26bae3ae115"
         }
       ],
-      "previous_version": "0.37.0",
+      "previous_version": "0.46.0",
       "archived_version": "0.36.1"
     },
     {
@@ -1842,20 +1846,20 @@
     {
       "id": "WackysDatabase",
       "package": "WackyMole-WackysDatabase",
-      "version": "2.6.15",
+      "version": "2.6.16",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15",
+      "source_root": "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16",
       "binary_identities": [
         {
-          "mod": "WackyMole-WackysDatabase-2.6.15",
+          "mod": "WackyMole-WackysDatabase-2.6.16",
           "enabled": true,
           "profile_path": "BepInEx/plugins/WackyMole-WackysDatabase/WackysDatabase.dll",
-          "size": 1409024,
-          "sha256": "153f57ce5d47570ad295dda050a965fcbd7d7d059d459003a1ce7b40475a0d62"
+          "size": 1415168,
+          "sha256": "d3d66703db4de020ac0c22ba871820c5adcc47d65585e863b00062a42a0785b2"
         }
       ],
       "archived_version": "2.5.35",
-      "previous_version": "2.5.40"
+      "previous_version": "2.6.15"
     },
     {
       "id": "Warfare",
@@ -1910,19 +1914,19 @@
     {
       "id": "WorldEditCommands",
       "package": "JereKuusela-World_Edit_Commands",
-      "version": "1.82.0",
+      "version": "1.87.0",
       "status_in_archive": "Installed profile audited on 2026-12-15; exact DLL and targeted source/resource checks. Historical archive retained.",
-      "source_root": "source-evidence/profile-updates/JereKuusela-World_Edit_Commands-1.82.0",
+      "source_root": "source-evidence/profile-updates/JereKuusela-World_Edit_Commands-1.87.0",
       "binary_identities": [
         {
-          "mod": "JereKuusela-World_Edit_Commands-1.82.0",
+          "mod": "JereKuusela-World_Edit_Commands-1.87.0",
           "enabled": true,
           "profile_path": "BepInEx/plugins/JereKuusela-World_Edit_Commands/WorldEditCommands.dll",
-          "size": 382464,
-          "sha256": "0cf8f9f17a3fb06fee26eaded2bef210b3bceda386a008a96cb4c068f3f547b5"
+          "size": 452096,
+          "sha256": "dd496d22c5e9f99448917ffcf507405123c1a4f0b64f2fe70c6553ceaa41e2a9"
         }
       ],
-      "previous_version": "1.81.0",
+      "previous_version": "1.82.0",
       "archived_version": "1.78.0"
     },
     {
@@ -3130,7 +3134,7 @@
     ]
   },
   "profile_update_2026_12_15": {
-    "captured_at": "2026-12-15T10:51:12+03:00",
+    "captured_at": "2026-12-15T13:09:04+03:00",
     "profile": "Default",
     "updated_existing_modules": [
       "AchievementEnabler",
@@ -3142,6 +3146,7 @@
       "Fertilizer",
       "GroupHUD",
       "InfinityHammer",
+      "Jotunn",
       "More_World_Locations_AIO",
       "MyLittleUI",
       "NetworkPerformanceSystem",
@@ -3154,6 +3159,7 @@
       "TradersExtended",
       "Transmog",
       "UpgradeWorld",
+      "UsefulRunestones",
       "ValheimCommunityPatch",
       "ValheimVisualEnhanced",
       "WackysDatabase",

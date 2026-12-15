@@ -1,8 +1,8 @@
 {
   "id": "AdventureBackpacks",
   "package": "Vapok-AdventureBackpacks",
-  "version": "2.4.7",
-  "pluginVersion": "2.4.7",
+  "version": "2.4.12",
+  "pluginVersion": "2.4.12",
   "assembly": "AdventureBackpacks",
   "guids": [
     "vapok.mods.adventurebackpacks"
@@ -81,14 +81,14 @@
       }
     },
     {
-      "type": "AdventureBackpacks.Assets.Factories.BackpackFactory+<>c__DisplayClass11_0",
+      "type": "AdventureBackpacks.Assets.Factories.BackpackFactory+<>c__DisplayClass12_0",
       "method": "<ResolveModelBundle>b__0",
       "values": {
         "Adventure Backpacks: Game restart required for model changes to take effect.": "Adventure Backpacks: чтобы сменить модель, перезапустите игру."
       }
     },
     {
-      "type": "AdventureBackpacks.Assets.Factories.BackpackFactory+<>c__DisplayClass11_0",
+      "type": "AdventureBackpacks.Assets.Factories.BackpackFactory+<>c__DisplayClass12_0",
       "method": "<ResolveModelBundle>b__1",
       "values": {
         "Adventure Backpacks: Game restart required for texture pack changes to take effect.": "Adventure Backpacks: чтобы сменить набор текстур, перезапустите игру."
@@ -104,12 +104,12 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/AdventureBackpacks.Translations.English.json",
-    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/AdventureBackpacks/AdventureBackpacks.cs",
-    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/Vapok.Common.Managers.Skill/Skill.cs",
-    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/Vapok.Common.Managers.Splash/CyberTooltipTrigger.cs",
-    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/Vapok.Common.Managers.Splash/SplashModalComponent.cs",
-    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/il/AdventureBackpacks.il"
+    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/AdventureBackpacks.Translations.English.json",
+    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/AdventureBackpacks/AdventureBackpacks.cs",
+    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/Vapok.Common.Managers.Skill/Skill.cs",
+    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/Vapok.Common.Managers.Splash/CyberTooltipTrigger.cs",
+    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/Vapok.Common.Managers.Splash/SplashModalComponent.cs",
+    "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/il/AdventureBackpacks.il"
   ],
   "notes": [
     "Английский текст взят из кода и ресурсов этой версии мода; русский перевод собственный.",

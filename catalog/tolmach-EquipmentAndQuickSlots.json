@@ -1,7 +1,7 @@
 {
   "id": "EquipmentAndQuickSlots",
   "package": "RandyKnapp-EquipmentAndQuickSlots",
-  "version": "3.2.1",
+  "version": "3.2.3",
   "assembly": "EquipmentAndQuickSlots",
   "guids": [
     "randyknapp.mods.equipmentandquickslots"
@@ -29,7 +29,7 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.1/EquipmentAndQuickSlots/EquipmentAndQuickSlots.cs"
+    "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.3/EquipmentAndQuickSlots/EquipmentAndQuickSlots.cs"
   ],
   "notes": [
     "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен.",
@@ -38,5 +38,5 @@
   "namespaces": [
     "EquipmentAndQuickSlots"
   ],
-  "pluginVersion": "3.2.1"
+  "pluginVersion": "3.2.3"
 }

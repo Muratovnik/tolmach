@@ -28,10 +28,10 @@
 | -------------------------------------------------------------------------------------------------------------------------------- | ------- |
 | [AAA Crafting](https://thunderstore.io/c/valheim/p/Azumatt/AAA_Crafting/)                                                        | 2.1.11 |
 | [Achievement Enabler](https://thunderstore.io/c/valheim/p/MidnightMods/AchievementEnabler/) | 0.5.2 |
-| [Adventure Backpacks](https://thunderstore.io/c/valheim/p/Vapok/AdventureBackpacks/)                                             | 2.4.7  |
+| [Adventure Backpacks](https://thunderstore.io/c/valheim/p/Vapok/AdventureBackpacks/)                                             | 2.4.12  |
 | [Air Animals](https://thunderstore.io/c/valheim/p/Marlthon/AirAnimals/)                                                          | 0.3.2 |
 | [Armory (Therzie)](https://thunderstore.io/c/valheim/p/Therzie/Armory/)                                                          | 1.4.3 |
-| [Async Save](https://thunderstore.io/c/valheim/p/MidnightMods/AsyncSave/)                                                        | 0.7.0 |
+| [Async Save](https://thunderstore.io/c/valheim/p/MidnightMods/AsyncSave/)                                                        | 0.9.0 |
 | [Azu Area Repair](https://thunderstore.io/c/valheim/p/Azumatt/AzuAreaRepair/)                                                    | 1.1.8 |
 | [Azu Auto Store](https://thunderstore.io/c/valheim/p/Azumatt/AzuAutoStore/)                                                      | 3.1.7 |
 | [Azu Crafty Boxes](https://thunderstore.io/c/valheim/p/Azumatt/AzuCraftyBoxes/)                                                  | 1.8.28 |
@@ -52,19 +52,19 @@
 | [Circlet Extended](https://thunderstore.io/c/valheim/p/shudnal/CircletExtended/) | 1.1.13 |
 | [Comfort Tweaks](https://thunderstore.io/c/valheim/p/Smoothbrain/ComfortTweaks/)                                                 | 3.3.11 |
 | [Conditional Config Sync](https://thunderstore.io/c/valheim/p/shudnal/ConditionalConfigSync/)                                    | 1.0.11 |
-| [Configuration Manager](https://thunderstore.io/c/valheim/p/shudnal/ConfigurationManager/)                                       | 1.1.27 |
+| [Configuration Manager](https://thunderstore.io/c/valheim/p/shudnal/ConfigurationManager/)                                       | 1.1.28 |
 | [Crafty Carts Remake](https://thunderstore.io/c/valheim/p/OdinPlus/CraftyCartsRemake/)                                           | 3.2.4 |
 | [Creature Level and Loot Control](https://thunderstore.io/c/valheim/p/Smoothbrain/CreatureLevelAndLootControl/)                  | 4.6.4 |
 | [Culinary Horizons](https://thunderstore.io/c/valheim/p/lnsanity/Culinary_Horizons/)                                             | 1.0.42 |
 | [Digitalroot's Gold Bars](https://thunderstore.io/c/valheim/p/Digitalroot/Digitalroots_GoldBars/)                                | 1.2.34 |
-| [Dive In](https://thunderstore.io/c/valheim/p/sighsorry/Dive_In/)                                                                | 1.2.10 |
+| [Dive In](https://thunderstore.io/c/valheim/p/sighsorry/Dive_In/)                                                                | 1.2.12 |
 | [Dynamic Storage Ammunition Piles](https://thunderstore.io/c/valheim/p/Muji/DynamicStorage_Ammunition_Piles/)                    | 1.0.3 |
 | [Dynamic Storage Butcher’s Hall](https://thunderstore.io/c/valheim/p/Muji/DynamicStorage_Butchers_Hall/)                         | 1.1.0 |
 | [Dynamic Storage Forge](https://thunderstore.io/c/valheim/p/Muji/DynamicStorageForge/)                                           | 1.0.2 |
 | [Dynamic Storage Materials](https://thunderstore.io/c/valheim/p/Muji/DynamicStorageMaterials/)                                   | 2.0.4 |
 | [Dynamic Storage Piles](https://thunderstore.io/c/valheim/p/MSchmoecker/DynamicStoragePiles/)                                    | 0.8.1 |
 | [Epic Loot](https://thunderstore.io/c/valheim/p/RandyKnapp/EpicLoot/)                                                            | 0.14.13 |
-| [Equipment and Quick Slots](https://thunderstore.io/c/valheim/p/RandyKnapp/EquipmentAndQuickSlots/)                              | 3.2.1 |
+| [Equipment and Quick Slots](https://thunderstore.io/c/valheim/p/RandyKnapp/EquipmentAndQuickSlots/)                              | 3.2.3 |
 | [Eternal Legends](https://thunderstore.io/c/valheim/p/Dreanegade/Eternal_Legends/)                                               | 1.0.4 |
 | [Expert Explorer](https://thunderstore.io/c/valheim/p/MilkMediaProductions/ExpertExplorer/)                                      | 1.7.0 |
 | [Fermenting](https://thunderstore.io/c/valheim/p/blacks7ar/Fermenting/)                                                          | 1.1.8 |
@@ -77,27 +77,27 @@
 | [HammerTime](https://thunderstore.io/c/valheim/p/MSchmoecker/HammerTime/)                                                        | 0.3.11 |
 | [Huginn Map](https://thunderstore.io/c/valheim/p/NightOfGames/Huginn_Map/)                                                       | 1.0.5 |
 | [Hunter Legacy](https://thunderstore.io/c/valheim/p/Dreanegade/Hunter_Legacy/)                                                   | 1.1.4 |
-| [Infinity Hammer](https://thunderstore.io/c/valheim/p/JereKuusela/Infinity_Hammer/)                                              | 1.92.0 |
+| [Infinity Hammer](https://thunderstore.io/c/valheim/p/JereKuusela/Infinity_Hammer/)                                              | 1.98.0 |
 | [Inventory Slots](https://thunderstore.io/c/valheim/p/sighsorry/InventorySlots/)                                                 | 1.5.15 |
-| [Jötunn](https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/)                                                             | 2.30.2 |
+| [Jötunn](https://thunderstore.io/c/valheim/p/ValheimModding/Jotunn/)                                                             | 2.30.3 |
 | [Location Placement Accelerator](https://thunderstore.io/c/valheim/p/NickPappas/Location_Placement_Accelerator/)                 | 1.0.24 |
 | [Magic Supremacy](https://thunderstore.io/c/valheim/p/Dreanegade/Magic_Supremacy/)                                               | 3.1.2 |
 | [Maxwell the Cat](https://thunderstore.io/c/valheim/p/trustworthy/MaxwellTheCat/)                                                | 0.0.1 |
 | [Mining](https://thunderstore.io/c/valheim/p/Smoothbrain/Mining/)                                                                | 1.1.7 |
 | [Missing Pieces](https://thunderstore.io/c/valheim/p/BentoG/MissingPieces/)                                                      | 2.3.2 |
-| [More World Locations AIO](https://thunderstore.io/c/valheim/p/warpalicious/More_World_Locations_AIO/)                           | 5.2.4 |
+| [More World Locations AIO](https://thunderstore.io/c/valheim/p/warpalicious/More_World_Locations_AIO/)                           | 5.2.7 |
 | [Move Build Pieces](https://thunderstore.io/c/valheim/p/DragonMotion/MoveBuildPieces/)                                           | 1.1.1 |
-| [My Little UI](https://thunderstore.io/c/valheim/p/shudnal/MyLittleUI/)                                                          | 1.2.34 |
-| [Network Performance System](https://thunderstore.io/c/valheim/p/MidnightMods/NetworkPerformanceSystem/)                         | 1.18.2 |
+| [My Little UI](https://thunderstore.io/c/valheim/p/shudnal/MyLittleUI/)                                                          | 1.2.35 |
+| [Network Performance System](https://thunderstore.io/c/valheim/p/MidnightMods/NetworkPerformanceSystem/)                         | 1.19.0 |
 | [Odin's Steelworks](https://thunderstore.io/c/valheim/p/OdinPlus/OdinsSteelworks/)                                               | 0.4.1 |
-| [Odin’s Food Barrels](https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/) | 1.4.1 |
+| [Odin’s Food Barrels](https://thunderstore.io/c/valheim/p/OdinPlus/OdinsFoodBarrels/) | 1.4.2 |
 | [Ore Mines](https://thunderstore.io/c/valheim/p/blacks7ar/OreMines/)                                                             | 1.2.1 |
 | [Passive Powers](https://thunderstore.io/c/valheim/p/Smoothbrain/PassivePowers/)                                                 | 1.1.5 |
 | [Perfect Placement](https://thunderstore.io/c/valheim/p/Azumatt/PerfectPlacement/)                                               | 1.2.2 |
 | [Plant Easily](https://thunderstore.io/c/valheim/p/Advize/PlantEasily/)                                                          | 2.3.1 |
 | [Plant Everything](https://thunderstore.io/c/valheim/p/Advize/PlantEverything/)                                                  | 1.21.4 |
 | [Portal Lines](https://thunderstore.io/c/valheim/p/Jumpingmushroom/PortalLines/)                                                 | 0.9.0 |
-| [Portal Preview](https://thunderstore.io/c/valheim/p/Ivvty/PortalPreview/) | 1.5.6 |
+| [Portal Preview](https://thunderstore.io/c/valheim/p/Ivvty/PortalPreview/) | 1.5.10 |
 | [Quick Stack Store Sort Trash Restock](https://thunderstore.io/c/valheim/p/Goldenrevolver/Quick_Stack_Store_Sort_Trash_Restock/) | 1.4.16 |
 | [Quick Teleport](https://thunderstore.io/c/valheim/p/OdinPlus/QuickTeleport/)                                                    | 2.0.4 |
 | [Recipe Description Expansion](https://thunderstore.io/c/valheim/p/Azumatt/Recipe_Description_Expansion/)                        | 1.1.9 |
@@ -106,8 +106,8 @@
 | [Renegade Vikings](https://thunderstore.io/c/valheim/p/blacks7ar/RenegadeVikings/)                                               | 1.4.2 |
 | [Sea Animals](https://thunderstore.io/c/valheim/p/Marlthon/SeaAnimals/)                                                          | 0.3.9 |
 | [Seed Bed](https://thunderstore.io/c/valheim/p/blacks7ar/SeedBed/)                                                               | 1.2.9 |
-| [Server devcommands](https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/)                                        | 1.116.0 |
-| [Shield Me Bruh](https://thunderstore.io/c/valheim/p/Vapok/ShieldMeBruh/)                                                        | 2.1.6 |
+| [Server devcommands](https://thunderstore.io/c/valheim/p/JereKuusela/Server_devcommands/)                                        | 1.120.0 |
+| [Shield Me Bruh](https://thunderstore.io/c/valheim/p/Vapok/ShieldMeBruh/)                                                        | 2.1.10 |
 | [Sleep Skip](https://thunderstore.io/c/valheim/p/Azumatt/SleepSkip/)                                                             | 1.3.2 |
 | [Smart Wishbone Updated](https://thunderstore.io/c/valheim/p/VerdantsAscent/SmartWishboneUpdated/)                               | 1.0.6 |
 | [Smelter Upgrades](https://thunderstore.io/c/valheim/p/OverDrive/SmelterUpgrades/)                                               | 1.1.5 |
@@ -121,19 +121,19 @@
 | [Take All Cooked](https://thunderstore.io/c/valheim/p/hoskope/TakeAllCooked/)                                                    | 1.1.0 |
 | [Torches Are Fires](https://thunderstore.io/c/valheim/p/blacks7ar/TorchesAreFires/)                                              | 1.1.0 |
 | [Traders Extended](https://thunderstore.io/c/valheim/p/shudnal/TradersExtended/)                                                 | 2.0.6 |
-| [Transmog](https://thunderstore.io/c/valheim/p/Alpus/Transmog/)                                                                  | 3.3.0 |
-| [Upgrade World](https://thunderstore.io/c/valheim/p/JereKuusela/Upgrade_World/) | 1.87.0 |
-| [Useful Runestones](https://thunderstore.io/c/valheim/p/sighsorry/UsefulRunestones/)                                             | 1.0.3 |
-| [Valheim Community Patch](https://thunderstore.io/c/valheim/p/MidnightMods/ValheimCommunityPatch/) | 0.46.0 |
+| [Transmog](https://thunderstore.io/c/valheim/p/Alpus/Transmog/)                                                                  | 3.4.0 |
+| [Upgrade World](https://thunderstore.io/c/valheim/p/JereKuusela/Upgrade_World/) | 1.90.0 |
+| [Useful Runestones](https://thunderstore.io/c/valheim/p/sighsorry/UsefulRunestones/)                                             | 1.0.4 |
+| [Valheim Community Patch](https://thunderstore.io/c/valheim/p/MidnightMods/ValheimCommunityPatch/) | 0.51.0 |
 | [Valheim Infinite Fire](https://thunderstore.io/c/valheim/p/MidnightMods/ValheimInfiniteFire/)                                   | 1.4.0 |
 | [Valheim Visual Enhanced](https://thunderstore.io/c/valheim/p/Pumpkin/ValheimVisualEnhanced/)                                    | 0.5.26 |
 | [Viking NPC Continued](https://thunderstore.io/c/valheim/p/SephrinMods/VikingNPC_Continued/)                                     | 0.4.4 |
 | [VNEI](https://thunderstore.io/c/valheim/p/MSchmoecker/VNEI/)                                                                    | 0.17.6 |
-| [Wacky's Database](https://thunderstore.io/c/valheim/p/WackyMole/WackysDatabase/)                                                | 2.6.15 |
+| [Wacky's Database](https://thunderstore.io/c/valheim/p/WackyMole/WackysDatabase/)                                                | 2.6.16 |
 | [Warfare](https://thunderstore.io/c/valheim/p/Therzie/Warfare/)                                                                  | 1.9.6 |
 | [Why Sleep Alone](https://thunderstore.io/c/valheim/p/TheLionCid/WhySleepAlone/)                                                 | 1.0.3 |
 | [Wield Equipment While Swimming](https://thunderstore.io/c/valheim/p/blacks7ar/WieldEquipmentWhileSwimming/)                     | 1.1.4 |
-| [World Edit Commands](https://thunderstore.io/c/valheim/p/JereKuusela/World_Edit_Commands/)                                      | 1.82.0 |
+| [World Edit Commands](https://thunderstore.io/c/valheim/p/JereKuusela/World_Edit_Commands/)                                      | 1.87.0 |
 | [XPortal](https://thunderstore.io/c/valheim/p/SpikeHimself/XPortal/)                                                             | 1.2.25 |
 
 Кроме модов, пакет содержит звуковые субтитры Valheim **1.0.32**.

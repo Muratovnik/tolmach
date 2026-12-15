@@ -1,7 +1,7 @@
 {
   "id": "WackysDatabase",
   "package": "WackyMole-WackysDatabase",
-  "version": "2.6.15",
+  "version": "2.6.16",
   "assembly": "WackysDatabase",
   "guids": [
     "WackyMole.WackysDatabase"
@@ -70,11 +70,11 @@
     }
   ],
   "sourceFiles": [
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/ServerSync/VersionCheck.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/wackydatabase.OBJimporter/HandleData.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/wackydatabase.Startup/Startup.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/wackydatabase/WMRecipeCust.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/il/WackysDatabase.il"
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16/ServerSync/VersionCheck.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16/wackydatabase.OBJimporter/HandleData.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16/wackydatabase.Startup/Startup.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16/wackydatabase/WMRecipeCust.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16/il/WackysDatabase.il"
   ],
   "notes": [
     "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен.",
@@ -85,5 +85,5 @@
     "wackydatabase",
     "ServerSync"
   ],
-  "pluginVersion": "2.6.15"
+  "pluginVersion": "2.6.16"
 }

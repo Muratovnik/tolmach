@@ -18,15 +18,15 @@
   {
     "id": "AdventureBackpacks",
     "guid": "vapok.mods.adventurebackpacks",
-    "pluginVersion": "2.4.7",
+    "pluginVersion": "2.4.12",
     "assembly": "AdventureBackpacks",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/AdventureBackpacks/AdventureBackpacks.cs",
-        "sha256": "690d8bec9f7f8ed64fbe6e4dc70800b66d08d21f46882d840741eb9797e8d741"
+        "path": "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/AdventureBackpacks/AdventureBackpacks.cs",
+        "sha256": "e6b377c5fd0df0b401b7b0dfe33af2fd31a4c2d7c77c7e28f5e3adb6bc581976"
       },
       {
-        "path": "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.7/AdventureBackpacks.csproj",
+        "path": "source-evidence/profile-updates/Vapok-AdventureBackpacks-2.4.12/AdventureBackpacks.csproj",
         "sha256": "bd4a1d587ba9dbe3d3cd2f6a337a7842bf84483b0a49dfc4df1f5db19352139d"
       }
     ]
@@ -82,16 +82,16 @@
   {
     "id": "AsyncSave",
     "guid": "MidnightsFX.AsyncSave",
-    "pluginVersion": "0.7.0",
+    "pluginVersion": "0.9.0",
     "assembly": "AsyncSave",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/MidnightMods-AsyncSave-0.7.0/AsyncSave/AsyncSave/AsyncSavePlugin.cs",
-        "sha256": "775d4e5a277767b69f8e1df814b3f59db7ee120ad863b020521e6f684e262101"
+        "path": "source-evidence/profile-updates/MidnightMods-AsyncSave-0.9.0/AsyncSave/AsyncSave/AsyncSavePlugin.cs",
+        "sha256": "b2dc0493444487cfe1700d13c4ac76e1e0675b8c39054ff7ca271bb2a4d8272e"
       },
       {
-        "path": "source-evidence/profile-updates/MidnightMods-AsyncSave-0.7.0/AsyncSave/AsyncSave.csproj",
-        "sha256": "ba9215e04fa5d7851544106b22aeb16c060406be24178157ef644e1f1a38c62e"
+        "path": "source-evidence/profile-updates/MidnightMods-AsyncSave-0.9.0/AsyncSave/AsyncSave.csproj",
+        "sha256": "9daf5a0d22bd0a40afd4a605226d8d8a332c4c59c5793756648938676d0c93a0"
       }
     ]
   },
@@ -419,15 +419,15 @@
   {
     "id": "ConfigurationManager",
     "guid": "_shudnal.ConfigurationManager",
-    "pluginVersion": "1.1.27",
+    "pluginVersion": "1.1.28",
     "assembly": "ConfigurationManager",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager/ConfigurationManager.cs",
-        "sha256": "325494265d0e7eeb7fcabbcfb4597dd4027e2531535c088af776b87133f1781f"
+        "path": "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager/ConfigurationManager.cs",
+        "sha256": "43673cf560bbad0566b5e57c145bde017cc323e35975ce7cef834f36adaedb23"
       },
       {
-        "path": "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.27/ConfigurationManager.csproj",
+        "path": "source-evidence/profile-updates/shudnal-ConfigurationManager-1.1.28/ConfigurationManager.csproj",
         "sha256": "bbee93545e11139aa6d52668f1627b456366c53f5d582c823a97e238cdc6014b"
       }
     ]
@@ -499,15 +499,15 @@
   {
     "id": "DiveIn",
     "guid": "sighsorry.DiveIn",
-    "pluginVersion": "1.2.10",
+    "pluginVersion": "1.2.12",
     "assembly": "DiveIn",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/DiveIn/ServerSyncModTemplate/ServerSyncModTemplatePlugin.cs",
-        "sha256": "a2878be0c147b1de4bb73df3b5c407cf2832f72cff78f5cbc2a09d25bbc93889"
+        "path": "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/DiveIn/ServerSyncModTemplate/ServerSyncModTemplatePlugin.cs",
+        "sha256": "e7f41c0d57a0078cfa9bd16e42aeb701963929154151bce6dfa8a5573be77fdd"
       },
       {
-        "path": "source-evidence/profile-updates/sighsorry-Dive_In-1.2.10/DiveIn/DiveIn.csproj",
+        "path": "source-evidence/profile-updates/sighsorry-Dive_In-1.2.12/DiveIn/DiveIn.csproj",
         "sha256": "b89af420f05c50715fe1d6db1b6839b607028f9fde5e30224a20ab89fe291f54"
       }
     ]
@@ -611,15 +611,15 @@
   {
     "id": "EquipmentAndQuickSlots",
     "guid": "randyknapp.mods.equipmentandquickslots",
-    "pluginVersion": "3.2.1",
+    "pluginVersion": "3.2.3",
     "assembly": "EquipmentAndQuickSlots",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.1/EquipmentAndQuickSlots/EquipmentAndQuickSlots.cs",
-        "sha256": "fecb0d490afab8150cfced1723691fa401736fef387004beee904c9cdb0c6fee"
+        "path": "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.3/EquipmentAndQuickSlots/EquipmentAndQuickSlots.cs",
+        "sha256": "ec6f0fd2f6fba5f7f2e4c5a4fe252dff0172af4ff26df7a910f4458a397a4e90"
       },
       {
-        "path": "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.1/EquipmentAndQuickSlots.csproj",
+        "path": "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.3/EquipmentAndQuickSlots.csproj",
         "sha256": "72737a72ed09d9f35f9d5100dec324fca37cee7c75d63a8bafd7be3ce304b65b"
       }
     ]
@@ -851,16 +851,16 @@
   {
     "id": "InfinityHammer",
     "guid": "infinity_hammer",
-    "pluginVersion": "1.92",
+    "pluginVersion": "1.98",
     "assembly": "InfinityHammer",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer/InfinityHammer.cs",
-        "sha256": "6d00aba4081c8a6335be9d058e593eb4f0d053b1a49ff741ee015b94c8b8a284"
+        "path": "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer/InfinityHammer.cs",
+        "sha256": "055ad6a232660ffdb1b866883e937d495fe3b66d2563b6e45ce38cb23ee11c62"
       },
       {
-        "path": "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.92.0/InfinityHammer.csproj",
-        "sha256": "2142e0fbee274d61016053d871548483e1d7e34b596e4396d9a9f1b692170a18"
+        "path": "source-evidence/profile-updates/JereKuusela-Infinity_Hammer-1.98.0/InfinityHammer.csproj",
+        "sha256": "23dba6be0697b3cfe1e795b96416b4515c2a1660ab59fa6a1332e5fc58b676d3"
       }
     ]
   },
@@ -883,16 +883,16 @@
   {
     "id": "Jotunn",
     "guid": "com.jotunn.jotunn",
-    "pluginVersion": "2.30.2",
+    "pluginVersion": "2.30.3",
     "assembly": "Jotunn",
     "sources": [
       {
-        "path": "source-evidence/localization/a/ValheimModding-Jotunn/Jotunn/Main.cs",
-        "sha256": "fab931fc1d743204810a64b7b83fc92844f7a68273611323ceed1489d62945ca"
+        "path": "source-evidence/profile-updates/ValheimModding-Jotunn-2.30.3/Jotunn/Main.cs",
+        "sha256": "43570c67a2d64b9cfc284f3e0fa84f6d983c2610e8c6da714995f7c55ad382df"
       },
       {
-        "path": "source-evidence/localization/a/ValheimModding-Jotunn/Jotunn.csproj",
-        "sha256": "4ff04301607e337a5839daf9815f5558f9ec04b261261cb53a0767a28fa5d7a1"
+        "path": "source-evidence/profile-updates/ValheimModding-Jotunn-2.30.3/Jotunn.csproj",
+        "sha256": "fd4125886a23f16add3d076fa6b89e5477c474baaba802a05c2de6e99ba482a6"
       }
     ]
   },
@@ -963,16 +963,16 @@
   {
     "id": "More_World_Locations_AIO",
     "guid": "warpalicious.More_World_Locations_AIO",
-    "pluginVersion": "5.2.4",
+    "pluginVersion": "5.2.7",
     "assembly": "More_World_Locations_AIO",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO/More_World_Locations_AIOPlugin.cs",
-        "sha256": "571b88bfb1af016ab2cac17f4377957080b4eceb81ec05ee2684320d89652b30"
+        "path": "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO/More_World_Locations_AIOPlugin.cs",
+        "sha256": "c8d4ce5566ca6a0fdd36be6cd1cbf2728ebc825ab78492dbc06d1ee365fc5629"
       },
       {
-        "path": "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.4/More_World_Locations_AIO.csproj",
-        "sha256": "6a403698fb34a0aac3eec29e285047d2ee5cee8b7a07055579fd591d924f5298"
+        "path": "source-evidence/profile-updates/warpalicious-More_World_Locations_AIO-5.2.7/More_World_Locations_AIO.csproj",
+        "sha256": "07126a1263efb5239bf673fc2cd22633b8ca17aef4153c57d8d8ad59733014aa"
       }
     ]
   },
@@ -995,15 +995,15 @@
   {
     "id": "MyLittleUI",
     "guid": "shudnal.MyLittleUI",
-    "pluginVersion": "1.2.34",
+    "pluginVersion": "1.2.35",
     "assembly": "MyLittleUI",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.34/MyLittleUI/MyLittleUI/MyLittleUI.cs",
-        "sha256": "350b1e06a6f5a2bfa9904290e511eb6b4e996eff191ca2b05deafc01efb7cfae"
+        "path": "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.35/MyLittleUI/MyLittleUI/MyLittleUI.cs",
+        "sha256": "e83ae7cbf393abe4d9e42276499f0f6092ee91c958447b4956ef73aac178f2e5"
       },
       {
-        "path": "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.34/MyLittleUI/MyLittleUI.csproj",
+        "path": "source-evidence/profile-updates/shudnal-MyLittleUI-1.2.35/MyLittleUI/MyLittleUI.csproj",
         "sha256": "235e5cf068928245d846ccb81d8e2dc5c92ddb040fb812e023ddd1c4d5758d36"
       }
     ]
@@ -1011,15 +1011,15 @@
   {
     "id": "NetworkPerformanceSystem",
     "guid": "MidnightsFX.NetworkPerformanceSystem",
-    "pluginVersion": "1.18.2",
+    "pluginVersion": "1.19.0",
     "assembly": "NetworkPerformanceSystem",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.2/NetworkPerformanceSystem/NetworkPerformanceSystem.cs",
-        "sha256": "6542fe692d640b5fd5489292965d3ddb69951a64325dd789eaa58aa61b40ba59"
+        "path": "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.19.0/NetworkPerformanceSystem/NetworkPerformanceSystem.cs",
+        "sha256": "0f2bd678c89b8ebecd57ffa3c5285bd7afd50e7b166136b26c0846a11bc7d8f3"
       },
       {
-        "path": "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.2/NetworkPerformanceSystem.csproj",
+        "path": "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.19.0/NetworkPerformanceSystem.csproj",
         "sha256": "442b53dff371a88533ddb3d6a33c077d7cabeeaae1f25681a31713e39052a856"
       }
     ]
@@ -1043,15 +1043,15 @@
   {
     "id": "OdinsFoodBarrels",
     "guid": "gravebear.odinsfoodbarrels",
-    "pluginVersion": "1.4.1",
+    "pluginVersion": "1.4.2",
     "assembly": "OdinsFoodBarrels",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/OdinsFoodBarrels/OdinsFoodBarrelsPlugin.cs",
-        "sha256": "d1948ff6cd8e890ee106300c30605389eb58774750fb2bd693d83c4c247bda5f"
+        "path": "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/OdinsFoodBarrels/OdinsFoodBarrelsPlugin.cs",
+        "sha256": "162304e92027c216a14aa401a1c827e43d1da05cdbbca05f9e84d1160d09e038"
       },
       {
-        "path": "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.1/OdinsFoodBarrels.csproj",
+        "path": "source-evidence/profile-updates/OdinPlus-OdinsFoodBarrels-1.4.2/OdinsFoodBarrels.csproj",
         "sha256": "de3f0de2d6bcf181c79d598232484f2f9a8c7c5f3d2b02863cc75dcc0d7c2c3f"
       }
     ]
@@ -1155,15 +1155,15 @@
   {
     "id": "PortalPreview",
     "guid": "ru.ivest.portalpreview",
-    "pluginVersion": "1.5.6",
+    "pluginVersion": "1.5.10",
     "assembly": "PortalPreview",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview/PortalPreviewPlugin.cs",
-        "sha256": "3f85785862960e580f0a809e01c89dfe2916b46c65ca0c71c9a1d814bf6a640b"
+        "path": "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview/PortalPreviewPlugin.cs",
+        "sha256": "04bf7766d5a20612d3190282c38915a6001e5fe40b90ace87834b1abb504ac1f"
       },
       {
-        "path": "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.6/PortalPreview.csproj",
+        "path": "source-evidence/profile-updates/Ivvty-PortalPreview-1.5.10/PortalPreview.csproj",
         "sha256": "589918a069077aa8d4b59177552c274a17a5748036df19a7c99e02bde02f114e"
       }
     ]
@@ -1299,32 +1299,32 @@
   {
     "id": "ServerDevcommands",
     "guid": "server_devcommands",
-    "pluginVersion": "1.116",
+    "pluginVersion": "1.120",
     "assembly": "ServerDevcommands",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/ServerDevcommands/ServerDevcommands.cs",
-        "sha256": "4313ce9f7a36fbd934fd2efdd20e2b1f2584e71a7c82efc5e2263c463bd50209"
+        "path": "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.120.0/ServerDevcommands/ServerDevcommands/ServerDevcommands.cs",
+        "sha256": "4dc039ee4eac9b43c739de2ef55d6ef543b4b0fe517208d61d213c9cd9a25b19"
       },
       {
-        "path": "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/ServerDevcommands.csproj",
-        "sha256": "79eb252aee636632b461634eee69d7b833381c6e3176687f6eabd9c4dbc97105"
+        "path": "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.120.0/ServerDevcommands/ServerDevcommands.csproj",
+        "sha256": "d4b25a2178eeb5762e56d7b83eba0f0a5b3d15c35c59fd14b9e9b2e9cdf4b29c"
       }
     ]
   },
   {
     "id": "ShieldMeBruh",
     "guid": "vapok.mods.shieldmebruh",
-    "pluginVersion": "2.1.6",
+    "pluginVersion": "2.1.10",
     "assembly": "ShieldMeBruh",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/ShieldMeBruh/ShieldMeBruh.cs",
-        "sha256": "3bef6c2f233fee7333f704c3e13c9375f8860dcd39fd8036d8154d653cdcf6e6"
+        "path": "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/ShieldMeBruh/ShieldMeBruh/ShieldMeBruh.cs",
+        "sha256": "78f252e2e5d27e9d8e84ba9b094b14112aaf4dbbb7435adf2f8bf6b7d0292204"
       },
       {
-        "path": "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/ShieldMeBruh.csproj",
-        "sha256": "067256df9b1365183b2bb5752ec1159ffdec957e296be570c7c9a4aab572e8da"
+        "path": "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.10/ShieldMeBruh/ShieldMeBruh.csproj",
+        "sha256": "80655c3088aa6c5080726459844248e525823097e29456b12a60135420ed7889"
       }
     ]
   },
@@ -1523,15 +1523,15 @@
   {
     "id": "Transmog",
     "guid": "Transmog",
-    "pluginVersion": "3.3.0",
+    "pluginVersion": "3.4.0",
     "assembly": "Transmog",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/Alpus-Transmog-3.3.0/Transmog/Transmog/Transmog.cs",
-        "sha256": "62e22b8adf4d192b69e9fd704ea461e21c2ce14333cc2b48cc94705cf5ced9ab"
+        "path": "source-evidence/profile-updates/Alpus-Transmog-3.4.0/Transmog/Transmog/Transmog.cs",
+        "sha256": "0c1374dff96470b8045e17ee141fb1061c37e7969f7e2029a713e80623b1d550"
       },
       {
-        "path": "source-evidence/profile-updates/Alpus-Transmog-3.3.0/Transmog/Transmog.csproj",
+        "path": "source-evidence/profile-updates/Alpus-Transmog-3.4.0/Transmog/Transmog.csproj",
         "sha256": "9715005906544c69faa89bc8123262186e89bb4466eef86d51cc213ee7a43e85"
       }
     ]
@@ -1555,32 +1555,32 @@
   {
     "id": "UpgradeWorld",
     "guid": "upgrade_world",
-    "pluginVersion": "1.87",
+    "pluginVersion": "1.90",
     "assembly": "UpgradeWorld",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/JereKuusela-Upgrade_World-1.87.0/UpgradeWorld/UpgradeWorld.cs",
-        "sha256": "f9905f8d168db566e8914eeeb67f1776010d3a2cac265ad3772773c121aabd98"
+        "path": "source-evidence/profile-updates/JereKuusela-Upgrade_World-1.90.0/UpgradeWorld/UpgradeWorld.cs",
+        "sha256": "0f17491b1f7ca63b07f93d3387562d4137bc8ba7a1125e9481fade57e33b4920"
       },
       {
-        "path": "source-evidence/profile-updates/JereKuusela-Upgrade_World-1.87.0/UpgradeWorld.csproj",
-        "sha256": "5bb20e1f4f33ffb92f972af829cefcaf8cae2132d5343aaa59e3976fd4b88844"
+        "path": "source-evidence/profile-updates/JereKuusela-Upgrade_World-1.90.0/UpgradeWorld.csproj",
+        "sha256": "f255f0be28cf1d9a8543194c55d85ed5570a7b712c256036f219987fa00587a6"
       }
     ]
   },
   {
     "id": "UsefulRunestones",
     "guid": "sighsorry.UsefulRunestones",
-    "pluginVersion": "1.0.3",
+    "pluginVersion": "1.0.4",
     "assembly": "UsefulRunestones",
     "sources": [
       {
-        "path": "source-evidence/localization/d/sighsorry-UsefulRunestones-proj/UsefulRunestones/UsefulRunestonesPlugin.cs",
-        "sha256": "bd115d4a27e8c0b94d8842980f8594fdadd2fa7136a96ef66840adb5583d9e3d"
+        "path": "source-evidence/profile-updates/sighsorry-UsefulRunestones-1.0.4/UsefulRunestones/UsefulRunestonesPlugin.cs",
+        "sha256": "22d3668c8334125f1951174b614969225b0a78094ea9885bfcfd42a86ee94e41"
       },
       {
-        "path": "source-evidence/localization/d/sighsorry-UsefulRunestones-proj/UsefulRunestones.csproj",
-        "sha256": "f218017d43f5d61674368cf1f595c04f0f9613debf0e54d1d998bf881d9c6352"
+        "path": "source-evidence/profile-updates/sighsorry-UsefulRunestones-1.0.4/UsefulRunestones.csproj",
+        "sha256": "b95342fdd5f93def6813961b66eb0bae3fec2aa5a20c0aec7a28aae84bfe9cb7"
       }
     ]
   },
@@ -1599,16 +1599,16 @@
   {
     "id": "ValheimCommunityPatch",
     "guid": "MidnightsFX.ValheimCommunityPatch",
-    "pluginVersion": "0.46.0",
+    "pluginVersion": "0.51.0",
     "assembly": "ValheimCommunityPatch",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/MidnightMods-ValheimCommunityPatch-0.46.0/ValheimCommunityPatch/ValheimCommunityPatch.cs",
-        "sha256": "9a56fc3a51ed1421f3190123fa3ccafadc0196e92594cacfd456be1cab18b84b"
+        "path": "source-evidence/profile-updates/MidnightMods-ValheimCommunityPatch-0.51.0/ValheimCommunityPatch/ValheimCommunityPatch.cs",
+        "sha256": "4bd29c26f22a4bfc153930688814fb472785420f4e13843dcb0cc82db90e1e28"
       },
       {
-        "path": "source-evidence/profile-updates/MidnightMods-ValheimCommunityPatch-0.46.0/ValheimCommunityPatch.csproj",
-        "sha256": "96b868be6c58a8efadda78d20fb8c8d895d2add23bb67172948a160263fc86e2"
+        "path": "source-evidence/profile-updates/MidnightMods-ValheimCommunityPatch-0.51.0/ValheimCommunityPatch.csproj",
+        "sha256": "68c7f5aa62082a8c9a4df10f65c84a4ceeb38113aa66ba5c31a2cdaf2cf6f9ee"
       }
     ]
   },
@@ -1663,15 +1663,15 @@
   {
     "id": "WackysDatabase",
     "guid": "WackyMole.WackysDatabase",
-    "pluginVersion": "2.6.15",
+    "pluginVersion": "2.6.16",
     "assembly": "WackysDatabase",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/wackydatabase/WMRecipeCust.cs",
-        "sha256": "c10e1c8270fe32df38be9afe20ddf3eb7ac5d2770a1614ea8f78c880500e0de5"
+        "path": "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16/wackydatabase/WMRecipeCust.cs",
+        "sha256": "f70d386873bb39aa1465985bebc9d32c89330cca5c6eb2b7858b5c2bf8859225"
       },
       {
-        "path": "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/WackysDatabase.csproj",
+        "path": "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.16/WackysDatabase.csproj",
         "sha256": "ebc40af293d9c5a18b2ba83ffe847a8e11da0553d8e784a528f2becce89e7fc4"
       }
     ]
@@ -1727,15 +1727,15 @@
   {
     "id": "WorldEditCommands",
     "guid": "world_edit_commands",
-    "pluginVersion": "1.82",
+    "pluginVersion": "1.87",
     "assembly": "WorldEditCommands",
     "sources": [
       {
-        "path": "source-evidence/profile-updates/JereKuusela-World_Edit_Commands-1.82.0/WorldEditCommands/WorldEditCommands.cs",
-        "sha256": "9332eabf615d39e1e31aaac89f5c6757ec5b2c9ad078379b6cd63236f334a4ba"
+        "path": "source-evidence/profile-updates/JereKuusela-World_Edit_Commands-1.87.0/WorldEditCommands/WorldEditCommands.cs",
+        "sha256": "b080b7d8715f74101d7a6ffde5479a13d66b5867384cfd6c76548b0fe9f65733"
       },
       {
-        "path": "source-evidence/profile-updates/JereKuusela-World_Edit_Commands-1.82.0/WorldEditCommands.csproj",
+        "path": "source-evidence/profile-updates/JereKuusela-World_Edit_Commands-1.87.0/WorldEditCommands.csproj",
         "sha256": "ba741f1a6beb12a4e92631b371eb79066dc0a4ab7554a3de0e510d403ffd73c3"
       }
     ]
