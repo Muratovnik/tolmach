@@ -53,7 +53,6 @@
   "notes": [
     "Scoped HUD error translation: Helper.Catch catches InvalidOperationException from command callbacks and calls AddError -> AddMessage -> Character.Message. RegisterLocation.Register and ResetChests.GetPrefabsForOperation provide the mod's two explicit InvalidOperationException messages; Executor.AddOperation invokes ResetChests.OnInit synchronously within the caught callback.",
     "Command names, parameter IDs, help, autocomplete and ordinary console operation reports remain outside coverage. No general Terminal.AddString adapter is installed. The Location prefix is also shared by the successful registration report in Register; its opaque location ID is preserved.",
-    "Exact installed DLL was decompiled and its literal instructions checked. Package version is 1.86.0; BepInPlugin reports 1.86. No game execution or screen layout validation is claimed.",
     "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ]
 }

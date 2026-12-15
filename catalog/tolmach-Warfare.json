@@ -809,7 +809,7 @@
   "returns": [],
   "prefabs": [],
   "sourceFiles": [
-    "profile/BepInEx/config/TherzieTranslations/Warfare/Warfare.English-LatestUpToDate.yml",
+    "source-evidence/profile-updates/Therzie-Warfare-1.9.6/Warfare.translations.English.yml",
     "source-evidence/profile-updates/Therzie-Warfare-1.9.6/Warfare/WarfarePlugin.cs"
   ],
   "notes": [

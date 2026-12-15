@@ -114,7 +114,7 @@
   "notes": [
     "Английский текст взят из кода и ресурсов этой версии мода; русский перевод собственный.",
     "Собственный русский перевод мода сохраняется, кроме шести явно перечисленных replaceNative: исправлены обещание вечного рюкзака, потерянные светлячок и волшебный сундук, название защиты от статуса «Холод» и ошибочное указание на силы Тора вместо сил игрока.",
-    "The native Russian gameplay table is preserved outside the explicit replaceNative allowlist. English keys and existing Russian values for those overrides were verified against the AdventureBackpacks 2.2.10 release commit 02d2326596d548199a9f02aa3e65e94c0f514377 (AdventureBackpacks/Translations/English.json and Translations/AdventureBackpacks.Russian.json). ColdResistance.cs removes only the Cold status; EffectsFactory.cs explicitly excludes freezing. Hard-coded privacy UI headers are translated in their exact display methods; optional ChebsNecromancy content absent from the checked installation is not added.",
+    "The native Russian gameplay table is preserved outside the explicit replaceNative allowlist. The 43 English keys in the DLL have matching keys in the Russian file bundled with 2.4.7. ColdResistance.cs removes only the Cold status; EffectsFactory.cs explicitly excludes freezing. Hard-coded privacy UI headers are translated in their exact display methods; optional ChebsNecromancy content absent from the checked installation is not added.",
     "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "replaceNative": [
