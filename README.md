@@ -17,28 +17,33 @@
 
 ## English overview
 
-Tolmach is a client-side Russian translation pack for Valheim mods and the base game's sound subtitles. Check the [coverage table](docs/COVERAGE.md) for translated screens and tested mod versions, or see the [installation guide in Russian](docs/INSTALLATION.md). Tolmach is maintained by Nikolai Muratov.
+Tolmach is a client-side Russian translation pack for Valheim mods and the base game's sound subtitles. Check the [coverage table](docs/COVERAGE.md) for translated screens and the mod versions used to verify source strings, or see the [installation guide in Russian](docs/INSTALLATION.md). Tolmach is maintained by Nikolai Muratov.
 
 ## Возможности
 
 Tolmach переводит интерфейс, подсказки, сообщения и названия в поддерживаемых модах. Например, в Equipment and Quick Slots слоты **Shoulders** и **Trinket** подписаны **«Плечи»** и **«Оберег»**. Для самой Valheim пакет добавляет русские звуковые субтитры и полные русские названия идолов. Если у мода уже есть русский перевод, Tolmach обычно дополняет его.
 
-В [таблице покрытия](docs/COVERAGE.md) указаны проверенные версии модов и переведённые разделы. В других версиях новые или изменённые строки могут остаться на английском.
+В [таблице покрытия](docs/COVERAGE.md) указаны переведённые разделы и версии модов, по которым сверяли исходные строки. Игровые проверки перечислены [отдельно](docs/VALIDATION.md). В других версиях новые или изменённые строки могут остаться на английском.
 
 ## Установка
 
-- **Gale или r2modman.** Найдите Tolmach в каталоге и установите в свой профиль Valheim. Менеджер установит BepInExPack_Valheim и JsonDotNET.
-- **ZIP с GitHub.** Скачайте пакет из [релизов](https://github.com/Muratovnik/tolmach/releases) и следуйте [инструкции по импорту или ручной установке](docs/INSTALLATION.md#установка-из-архива).
+**Через Gale или r2modman.** Найдите Tolmach в каталоге менеджера и установите в нужный профиль Valheim. Менеджер добавит зависимости BepInExPack_Valheim и JsonDotNET.
 
-Tolmach нужен только у игрока. Переводимые моды устанавливаются отдельно. Перед обновлением закройте игру.
+**Из архива GitHub.** Скачайте `Muratovnik-Tolmach-<версия>.zip` из [релизов](https://github.com/Muratovnik/tolmach/releases). Выберите способ:
+
+- [Импорт в Gale](docs/INSTALLATION.md#импорт-в-менеджер). В нужном профиле откройте «Импорт» → «…локальный мод», укажите ZIP и проверьте, что Tolmach и его зависимости включены.
+- [Ручная установка](docs/INSTALLATION.md#копирование-файлов-вручную). Установите BepInExPack_Valheim и JsonDotNET, затем скопируйте содержимое папки `plugins` из ZIP в `BepInEx/plugins/Tolmach` выбранного профиля. Папка `catalog` должна лежать рядом с `Tolmach.dll`.
+
+Tolmach нужен только у игрока. Переводимые моды устанавливаются отдельно. Перед обновлением или ручной установкой закройте игру.
 
 ## Первый запуск
 
-1. Запустите Valheim из профиля, где включены Tolmach и нужный вам мод.
-2. Выберите русский язык в настройках Valheim. Если сменили язык, перезапустите игру.
-3. Откройте экран из [таблицы покрытия](docs/COVERAGE.md). Например, с Equipment and Quick Slots проверьте подписи слотов **«Плечи»** и **«Оберег»** в инвентаре.
+Запустите Valheim из профиля с включённым Tolmach. Выберите русский язык в настройках игры и перезапустите её, если сменили язык. Перевод применяется автоматически.
 
-Перевод применяется автоматически. Если текст остался английским, сверьте версию мода и нужный экран с таблицей, затем откройте [диагностику](docs/INSTALLATION.md#диагностика).
+- **Без дополнительных модов.** Войдите в мир и наведите курсор на еду в инвентаре. В подсказке ищите «ОЗ/тик» и длительность на русском, например «25 мин 30 с».
+- **С модом.** Включите нужный мод в том же профиле и откройте экран из [таблицы покрытия](docs/COVERAGE.md). Например, с Equipment and Quick Slots в инвентаре появятся подписи «Плечи» и «Оберег».
+
+Если текст остался английским, проверьте профиль и язык, а для перевода мода сверьте его версию и нужный экран с таблицей. Затем откройте [диагностику](docs/INSTALLATION.md#диагностика).
 
 ## Документация
 
