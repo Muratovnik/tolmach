@@ -6,8 +6,12 @@
   "guids": [
     "blacks7ar.Fermenting"
   ],
-  "words": {},
-  "englishWords": {},
+  "words": {
+    "skilldesc_Fermenting": "Повышает скорость брожения и количество получаемого продукта."
+  },
+  "englishWords": {
+    "skilldesc_Fermenting": "Increase production speed and product output of Fermenters."
+  },
   "texts": {
     "Fermenting": "Брожение",
     "Increase production speed and product output of Fermenters.": "Повышает скорость брожения и количество получаемого продукта."

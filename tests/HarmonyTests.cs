@@ -555,6 +555,24 @@ namespace Tolmach.Tests
             Assert.That(m.Warnings, Has.Some.StartsWith("UI adapter skipped FixtureOptional.Integration.OptionalArgument"));
             Assert.That(m.Warnings, Has.Some.StartsWith("Expected return adapter not found"), "Final adapter checks still run.");
         }
+        [TestCase("Fermenting", "skilldesc_Fermenting", "Повышает скорость брожения и количество получаемого продукта.")]
+        [TestCase("QuickStackStore", "quickstackstore_sortlabelcharacter", "S")]
+        [TestCase("QuickStackStore", "quickstackstore_quickstacklabelcharacter", "Q")]
+        [TestCase("QuickStackStore", "quickstackstore_restocklabelcharacter", "R")]
+        public void RussianTableRestoresMissingModKey(string module, string key, string expected)
+        {
+            LoadModule(module);
+            Localization main = Localization.instance;
+            InstallBridge(() => "English");
+            // No mod loader runs when the game rebuilds this table.
+            main.SetLanguage("Russian");
+            Assert.That(main.Localize("$" + key), Is.EqualTo(expected));
+            main.AddWord(key, "Я");
+            LocalizationBridge.InjectMain();
+            Assert.That(main.Translate(key), Is.EqualTo("Я"), "A custom translation takes precedence.");
+            main.SetLanguage("English");
+            Assert.That(main.Translate(key), Is.EqualTo("[" + key + "]"), "Other languages stay untouched.");
+        }
         [Test]
         public void NativeRefreshClearsTextCachedBeforeAKeyWasKnown()
         {

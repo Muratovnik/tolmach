@@ -10,8 +10,16 @@
   "namespaces": [
     "ServerSync"
   ],
-  "words": {},
-  "englishWords": {},
+  "words": {
+    "quickstackstore_restocklabelcharacter": "R",
+    "quickstackstore_quickstacklabelcharacter": "Q",
+    "quickstackstore_sortlabelcharacter": "S"
+  },
+  "englishWords": {
+    "quickstackstore_restocklabelcharacter": "R",
+    "quickstackstore_quickstacklabelcharacter": "Q",
+    "quickstackstore_sortlabelcharacter": "S"
+  },
   "texts": {},
   "patterns": [],
   "returns": [],
@@ -56,8 +64,8 @@
     "source-evidence/profile-updates/Goldenrevolver-Quick_Stack_Store_Sort_Trash_Restock-1.4.16/QuickStackStore.ldstr.il"
   ],
   "notes": [
-    "The mod loads QuickStackStore.Russian.json (package file, identical to the embedded resource) via Localization.AddWord with the quickstackstore_ prefix; all 30 English keys have Russian, so no words are filled.",
-    "Only gap: the bundled ServerSync copy (ConfigSync with MinimumRequiredVersion 1.4.15) shows English version-mismatch messages; literals match tolmach-AzuAutoStore.json.",
+    "QuickStackStore loads its translations in FejdStartup.Awake. Restore missing inventory button characters after a language table rebuild using the same letters as the Russian and English resources.",
+    "The bundled ServerSync copy (ConfigSync with MinimumRequiredVersion 1.4.15) shows English version-mismatch messages; literals match tolmach-AzuAutoStore.json.",
     "Пакет текущего профиля проверен 2026-10-17 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Игровая приёмка относится к общей квитанции выпуска."
   ]
 }
