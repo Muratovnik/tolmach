@@ -212,6 +212,26 @@ namespace Tolmach.Tests
             Assert.That(hover.Translate("Моя метка: Bone Meal"), Is.EqualTo("Моя метка: Bone Meal"));
         }
 
+        [TestCase("AdventureBackpacks")]
+        [TestCase("ShieldMeBruh")]
+        public void VapokTranslatesOnlyTheConnectionBannerAtTheTextSetter(string id)
+        {
+            Module m = CatalogLoader.Read(Catalog(id));
+            ComposedSpec rule = m.composed.Single(c => c.sites.Any(s => s.type == "Vapok.Common.Managers.Splash.SplashModalComponent"
+                && s.method == "SetPrivacyPolicyContent"));
+            TextTable display = ComposedNames.OwnTable(m, rule);
+            const string banner = "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Загрузка политики конфиденциальности...</b></color>";
+            Assert.That(display.Translate(banner), Is.EqualTo(banner.Replace("CONNECTING TO", "ПОДКЛЮЧЕНИЕ К")));
+            Assert.That(display.Translate(banner.Replace("Загрузка политики конфиденциальности...", "Fetching Privacy Policy...")),
+                Is.EqualTo(banner.Replace("CONNECTING TO", "ПОДКЛЮЧЕНИЕ К")));
+            string custom = banner.Replace("Загрузка политики конфиденциальности...", "Моя подпись");
+            Assert.That(display.Translate(custom), Is.EqualTo(custom));
+            const string policy = "<b>Privacy Policy</b>\nContact: vapok.io/privacy-policy";
+            Assert.That(display.Translate(policy), Is.EqualTo(policy));
+            Assert.That(display.Translate(banner + "\n" + policy), Is.EqualTo(banner + "\n" + policy));
+            Assert.That(m.literals.Any(site => site.type.Contains("<FetchPrivacyPolicyCoroutine>")), Is.False);
+        }
+
         [Test]
         public void GroupHudMinutesAndMetresAreTranslatedOnlyInTheirOwnMethods()
         {

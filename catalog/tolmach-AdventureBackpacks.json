@@ -93,13 +93,6 @@
       "values": {
         "Adventure Backpacks: Game restart required for texture pack changes to take effect.": "Adventure Backpacks: чтобы сменить набор текстур, перезапустите игру."
       }
-    },
-    {
-      "type": "Vapok.Common.Managers.Splash.SplashModalComponent+<FetchPrivacyPolicyCoroutine>d__118",
-      "method": "MoveNext",
-      "values": {
-        "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>": "<color=#7b9ab9>// ПОДКЛЮЧЕНИЕ К vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>"
-      }
     }
   ],
   "prefabs": [],
@@ -124,5 +117,19 @@
     "vapok_mod_item_backpack_mistlands_description",
     "vapok_mod_se_cold_immunity",
     "vapok_mod_no_inception5"
+  ],
+  "composed": [
+    {
+      "sites": [
+        {
+          "type": "Vapok.Common.Managers.Splash.SplashModalComponent",
+          "method": "SetPrivacyPolicyContent"
+        }
+      ],
+      "texts": {
+        "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Загрузка политики конфиденциальности...</b></color>": "<color=#7b9ab9>// ПОДКЛЮЧЕНИЕ К vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Загрузка политики конфиденциальности...</b></color>",
+        "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Fetching Privacy Policy...</b></color>": "<color=#7b9ab9>// ПОДКЛЮЧЕНИЕ К vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Загрузка политики конфиденциальности...</b></color>"
+      }
+    }
   ]
 }

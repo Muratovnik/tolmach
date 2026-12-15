@@ -14,6 +14,7 @@
 
 ### Bug Fixes
 
+- В Adventure Backpacks и Shield Me Bruh переведён индикатор загрузки политики конфиденциальности. Исправлены два предупреждения при запуске.
 - При повторной загрузке словаря Tolmach восстанавливает недостающие описание навыка Fermenting и подписи кнопок Q, S и R в Quick Stack. Уже заданные переводы сохраняются. ([4eaa7c0](https://github.com/Muratovnik/tolmach/commit/4eaa7c0ecc0a4b3746eb2958d52e01ba610df989))
 - Обновлены привязки сообщений Adventure Backpacks, World Edit Commands и Infinity Hammer, кнопки сброса настроек и версий в предупреждениях Warfare и More World Locations. Убраны правила для отсутствующего в новой версии святилища испытаний. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
 

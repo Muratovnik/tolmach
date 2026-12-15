@@ -29,7 +29,7 @@
   ],
   "notes": [
     "The only player-facing text is the shared Vapok startup splash: SplashLocalization already carries the mod's own Russian, so this covers the hard-coded rest; the embedded English translation table is empty.",
-    "The tagline is set in ShieldMeBruh.Awake before Tolmach patches and is translated at the TMP set_text sink of SplashModalComponent.CreateText; the other strings are exact literals of their display methods, the first two worded as in the AdventureBackpacks catalog.",
+    "The tagline is set in ShieldMeBruh.Awake before Tolmach patches and is translated at the TMP set_text sink of SplashModalComponent.CreateText. The connection banner is translated in SetPrivacyPolicyContent, preserving the mod’s own loading text. The other strings are exact literals of their display methods.",
     "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "literals": [
@@ -59,12 +59,19 @@
         "</color> <color=#c8d6e5>Navigate</color>      <color=#64f0fc>": "</color> <color=#c8d6e5>Перемещение</color>      <color=#64f0fc>",
         "</color> <color=#c8d6e5>Scroll</color>": "</color> <color=#c8d6e5>Прокрутка</color>"
       }
-    },
+    }
+  ],
+  "composed": [
     {
-      "type": "Vapok.Common.Managers.Splash.SplashModalComponent+<FetchPrivacyPolicyCoroutine>d__118",
-      "method": "MoveNext",
-      "values": {
-        "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>": "<color=#7b9ab9>// ПОДКЛЮЧЕНИЕ К vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>"
+      "sites": [
+        {
+          "type": "Vapok.Common.Managers.Splash.SplashModalComponent",
+          "method": "SetPrivacyPolicyContent"
+        }
+      ],
+      "texts": {
+        "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Загрузка политики конфиденциальности...</b></color>": "<color=#7b9ab9>// ПОДКЛЮЧЕНИЕ К vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Загрузка политики конфиденциальности...</b></color>",
+        "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Fetching Privacy Policy...</b></color>": "<color=#7b9ab9>// ПОДКЛЮЧЕНИЕ К vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>Загрузка политики конфиденциальности...</b></color>"
       }
     }
   ]
