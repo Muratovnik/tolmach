@@ -11,6 +11,27 @@ namespace Tolmach
     // One instance per Plugin.Awake. Updating a report never borrows the identity of an earlier run.
     internal sealed class RuntimeReport
     {
+        internal const string FileName = "Tolmach.runtime.txt";
+
+        internal static void LogStartup(ICollection<Module> modules, bool saved, Action<string> info, Action<string> warn)
+        {
+            int affected = modules.Count(m => m.Warnings.Count != 0);
+            string message = "Loaded " + modules.Count + " translation modules.";
+            if (affected != 0)
+                message += " Warnings: " + modules.Sum(m => m.Warnings.Count) + " (affected modules: " + affected +
+                    ", version mismatches: " + modules.Count(m => !m.ExactVersion) + ").";
+            if (saved) message += " See BepInEx/config/" + FileName;
+            if (affected == 0) info(message);
+            else warn(message);
+            if (!saved) LogDetails(modules, warn);
+        }
+
+        internal static void LogDetails(IEnumerable<Module> modules, Action<string> warn)
+        {
+            foreach (Module module in modules)
+                foreach (string warning in module.Warnings) warn(module.id + ": " + warning);
+        }
+
         internal readonly string SessionId = Guid.NewGuid().ToString("N");
         internal readonly DateTime StartedUtc = DateTime.UtcNow;
         internal RuntimeStatus Status = RuntimeStatus.Initializing;

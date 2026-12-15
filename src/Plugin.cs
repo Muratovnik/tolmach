@@ -150,7 +150,7 @@ namespace Tolmach
                 report.Status = RuntimeStatus.Failed;
                 Notes.Add("Initialization failed: " + e.GetType().Name + ". See the current BepInEx log.");
                 Logger.LogError("Initialization failed: " + e);
-                WriteReport(); // Preserve module warnings before cleanup clears runtime state.
+                if (!WriteReport()) RuntimeReport.LogDetails(TextEngine.Modules.Values, Warn);
                 Cleanup();
             }
         }
@@ -225,8 +225,8 @@ namespace Tolmach
             NativeAdapters.Refresh();
             started = true;
             report.Status = RuntimeStatus.Active;
-            Logger.LogInfo("Loaded " + TextEngine.Modules.Count + " translation modules. Runtime coverage report: Tolmach.runtime.txt in BepInEx/config.");
-            WriteReport();
+            bool saved = WriteReport();
+            RuntimeReport.LogStartup(TextEngine.Modules.Values, saved, message => Logger.LogInfo(message), Warn);
         }
 
         private IEnumerator Start()
@@ -258,6 +258,11 @@ namespace Tolmach
             TextEngine.Modules.Clear();
             started = false;
         }
+        internal static void ModuleWarning(string id, string message)
+        {
+            // Startup warnings are already in the report. Later warnings may arrive between writes.
+            if (report == null || report.Status != RuntimeStatus.Initializing) Warn(id + ": " + message);
+        }
         internal static void Warn(string text)
         {
             if (Log != null) Log.LogWarning(text);
@@ -266,14 +271,19 @@ namespace Tolmach
         {
             if (Log != null) Log.LogDebug(text);
         }
-        internal static void WriteReport()
+        internal static bool WriteReport()
         {
-            if (report == null) return;
+            if (report == null) return false;
             try
             {
-                report.Write(Path.Combine(Paths.ConfigPath, "Tolmach.runtime.txt"), TextEngine.IsRussian, TextEngine.Modules.Values, Notes);
+                report.Write(Path.Combine(Paths.ConfigPath, RuntimeReport.FileName), TextEngine.IsRussian, TextEngine.Modules.Values, Notes);
+                return true;
             }
-            catch (Exception e) { Warn("Could not write runtime report: " + e.GetType().Name); }
+            catch (Exception e)
+            {
+                Warn("Could not write runtime report: " + e.GetType().Name);
+                return false;
+            }
         }
     }
 }

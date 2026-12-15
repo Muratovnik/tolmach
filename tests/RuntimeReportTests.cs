@@ -70,6 +70,45 @@ namespace Tolmach.Tests
         }
 
         [Test]
+        public void StartupSummarizesWarningsOnceAndRetainsEachDetailInTheReport()
+        {
+            var modules = new[] { new Module { id = "First" }, new Module { id = "Second", ExactVersion = true },
+                new Module { id = "Clean", ExactVersion = true } };
+            modules[0].Warn("expected version differs");
+            modules[0].Warn("missing key");
+            modules[0].Warn("missing key");
+            modules[1].Warn("missing hook");
+            var log = new System.Collections.Generic.List<string>();
+            RuntimeReport.LogStartup(modules, true, s => Assert.Fail(s), log.Add);
+            Assert.That(log, Has.Count.EqualTo(1));
+            Assert.That(log[0], Does.Contain("Loaded 3").And.Contain("Warnings: 3").And.Contain("affected modules: 2")
+                .And.Contain("version mismatches: 1").And.Contain("BepInEx/config/Tolmach.runtime.txt").And.Not.Contain("missing"));
+            string detail = new RuntimeReport().Render(false, modules, new string[0]);
+            Assert.That(detail, Does.Contain("expected version differs").And.Contain("missing key").And.Contain("missing hook"));
+        }
+
+        [Test]
+        public void CleanStartupOnlyWritesOneInfoLine()
+        {
+            var log = new System.Collections.Generic.List<string>();
+            RuntimeReport.LogStartup(new[] { new Module { ExactVersion = true } }, true, log.Add, s => Assert.Fail(s));
+            Assert.That(log, Has.Count.EqualTo(1));
+            Assert.That(log[0], Does.Contain("Loaded 1").And.Not.Contain("Warnings"));
+        }
+
+        [Test]
+        public void UnwritableReportFallsBackToModuleDetailsWithoutPointingAtAnOldFile()
+        {
+            var m = new Module { id = "Example" };
+            m.Warn("missing literal");
+            var log = new System.Collections.Generic.List<string>();
+            RuntimeReport.LogStartup(new[] { m }, false, s => Assert.Fail(s), log.Add);
+            Assert.That(log, Has.Count.EqualTo(2));
+            Assert.That(log[0], Does.Not.Contain("Tolmach.runtime.txt"));
+            Assert.That(log[1], Is.EqualTo("Example: missing literal"));
+        }
+
+        [Test]
         public void ReportRetainsAdapterDetailsAlongsideLanguageAndState()
         {
             Module m = new Module { id = "example", UiAllowed = false };

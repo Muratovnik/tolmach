@@ -8,6 +8,7 @@
 
 ### Features
 
+- В консоли при запуске теперь одна сводка вместо отдельных предупреждений по каждому моду. Подробности остаются в `BepInEx/config/Tolmach.runtime.txt`. Если файл недоступен, Tolmach пишет их в журнал.
 - **Fertilizer:** добавлены строки «Рост» и «Ягоды» с названием костной муки. Обновлены ключи подкормки и сообщения «Уже подкормлено». ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
 - **Интерфейс:** переведены единицы времени и расстояния в GroupHUD, описание сочетаний клавиш в Configuration Manager и ожидание свёрнутой игры хоста без таймера в Network Performance System. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
 

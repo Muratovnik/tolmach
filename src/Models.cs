@@ -148,7 +148,7 @@ namespace Tolmach
         {
             if (Warnings.Contains(message)) return;
             Warnings.Add(message);
-            Plugin.Warn(id + ": " + message);
+            Plugin.ModuleWarning(id, message);
         }
         // Marks a plugin's types declared outside any namespace; an empty entry would be rejected.
         public const string GlobalNamespace = "<global>";
