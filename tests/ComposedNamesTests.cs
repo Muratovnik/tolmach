@@ -198,6 +198,21 @@ namespace Tolmach.Tests
         }
 
         [Test]
+        public void FertilizerUsesTheCurrentActionKeysAndTranslatesOnlyKnownPickableLines()
+        {
+            Module m = CatalogLoader.Read(Catalog("Fertilizer"));
+            Assert.That(m.words["DHG_fertilize"], Is.EqualTo("Подкормка"));
+            Assert.That(m.words["DHG_already_fertilized"], Is.EqualTo("Уже подкормлено"));
+            ComposedSpec rule = m.composed.Single(c => c.sites.Any(s => s.type == "Pickable" && s.method == "GetHoverText"));
+            TextTable hover = ComposedNames.SharedTable(m, rule);
+            string vine = "Виноград\n" + m.words["DHG_fert_growth"] + ": Enriched Bone Meal\n"
+                + m.words["DHG_fert_berries"] + ": Enhanced Bone Meal";
+            Assert.That(hover.Translate(vine), Is.EqualTo("Виноград\nРост: Обогащенная костная мука\nЯгоды: Усиленная костная мука"));
+            Assert.That(hover.Translate("Малина\nBone Meal"), Is.EqualTo("Малина\nКостная мука"));
+            Assert.That(hover.Translate("Моя метка: Bone Meal"), Is.EqualTo("Моя метка: Bone Meal"));
+        }
+
+        [Test]
         public void GroupHudMinutesAndMetresAreTranslatedOnlyInTheirOwnMethods()
         {
             // FormatFoodTime returns "15m" for minutes, DistanceText "120m" or "120m С" for metres.

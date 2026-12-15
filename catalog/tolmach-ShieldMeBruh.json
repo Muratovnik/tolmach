@@ -1,8 +1,8 @@
 {
   "id": "ShieldMeBruh",
   "package": "Vapok-ShieldMeBruh",
-  "version": "2.1.5",
-  "pluginVersion": "2.1.5",
+  "version": "2.1.6",
+  "pluginVersion": "2.1.6",
   "assembly": "ShieldMeBruh",
   "guids": [
     "vapok.mods.shieldmebruh"
@@ -19,17 +19,18 @@
   "returns": [],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.5/ShieldMeBruh/ShieldMeBruh/ShieldMeBruh.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.5/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashLocalization.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.5/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashModalComponent.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.5/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashGamepadController.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.5/ShieldMeBruh/Vapok.Common.Managers.Splash/CyberTooltipTrigger.cs",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.5/resources/ShieldMeBruh.Translations.English.json",
-    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.5/il/ShieldMeBruh.il"
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/ShieldMeBruh/ShieldMeBruh.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashLocalization.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashModalComponent.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/SplashGamepadController.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/ShieldMeBruh/Vapok.Common.Managers.Splash/CyberTooltipTrigger.cs",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/resources/ShieldMeBruh.Translations.English.json",
+    "source-evidence/profile-updates/Vapok-ShieldMeBruh-2.1.6/il/ShieldMeBruh.il"
   ],
   "notes": [
     "The only player-facing text is the shared Vapok startup splash: SplashLocalization already carries the mod's own Russian, so this covers the hard-coded rest; the embedded English translation table is empty.",
-    "The tagline is set in ShieldMeBruh.Awake before Tolmach patches and is translated at the TMP set_text sink of SplashModalComponent.CreateText; the other strings are exact literals of their display methods, the first two worded as in the AdventureBackpacks catalog."
+    "The tagline is set in ShieldMeBruh.Awake before Tolmach patches and is translated at the TMP set_text sink of SplashModalComponent.CreateText; the other strings are exact literals of their display methods, the first two worded as in the AdventureBackpacks catalog.",
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "literals": [
     {
@@ -57,6 +58,13 @@
         "</color> <color=#c8d6e5>Close</color>      <color=#64f0fc>": "</color> <color=#c8d6e5>Закрыть</color>      <color=#64f0fc>",
         "</color> <color=#c8d6e5>Navigate</color>      <color=#64f0fc>": "</color> <color=#c8d6e5>Перемещение</color>      <color=#64f0fc>",
         "</color> <color=#c8d6e5>Scroll</color>": "</color> <color=#c8d6e5>Прокрутка</color>"
+      }
+    },
+    {
+      "type": "Vapok.Common.Managers.Splash.SplashModalComponent+<FetchPrivacyPolicyCoroutine>d__118",
+      "method": "MoveNext",
+      "values": {
+        "<color=#7b9ab9>// CONNECTING TO vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>": "<color=#7b9ab9>// ПОДКЛЮЧЕНИЕ К vapok.io/privacy-policy...</color>\n<color=#64f0fc><b>"
       }
     }
   ]

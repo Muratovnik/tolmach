@@ -1,7 +1,7 @@
 {
   "id": "Warfare",
   "package": "Therzie-Warfare",
-  "version": "1.9.5",
+  "version": "1.9.6",
   "assembly": "Warfare",
   "guids": [
     "Therzie.Warfare"
@@ -810,23 +810,23 @@
   "prefabs": [],
   "sourceFiles": [
     "profile/BepInEx/config/TherzieTranslations/Warfare/Warfare.English-LatestUpToDate.yml",
-    "source-evidence/profile-updates/Therzie-Warfare-1.9.5/Warfare/WarfarePlugin.cs"
+    "source-evidence/profile-updates/Therzie-Warfare-1.9.6/Warfare/WarfarePlugin.cs"
   ],
   "notes": [
     "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен.",
-    "Пакет текущего профиля проверен 2026-10-17 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Игровая приёмка относится к общей квитанции выпуска."
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "namespaces": [
     "Warfare",
     "ServerSync"
   ],
-  "pluginVersion": "1.9.5",
+  "pluginVersion": "1.9.6",
   "literals": [
     {
       "type": "Warfare.RpcHandlers",
       "method": "RPC_Warfare_Version",
       "values": {
-        "Warfare Installed: 1.9.5\n Needed: ": "Warfare: установлена версия 1.9.5\n Требуется: "
+        "Warfare Installed: 1.9.6\n Needed: ": "Warfare: установлена версия 1.9.6\n Требуется: "
       }
     },
     {

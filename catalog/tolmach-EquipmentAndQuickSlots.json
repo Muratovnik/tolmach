@@ -1,7 +1,7 @@
 {
   "id": "EquipmentAndQuickSlots",
   "package": "RandyKnapp-EquipmentAndQuickSlots",
-  "version": "3.1.3",
+  "version": "3.2.1",
   "assembly": "EquipmentAndQuickSlots",
   "guids": [
     "randyknapp.mods.equipmentandquickslots"
@@ -29,13 +29,14 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/localization/a/RandyKnapp-EquipmentAndQuickSlots/EquipmentAndQuickSlots/EquipmentAndQuickSlots.cs"
+    "source-evidence/profile-updates/RandyKnapp-EquipmentAndQuickSlots-3.2.1/EquipmentAndQuickSlots/EquipmentAndQuickSlots.cs"
   ],
   "notes": [
-    "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен."
+    "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен.",
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "namespaces": [
     "EquipmentAndQuickSlots"
   ],
-  "pluginVersion": "3.1.3"
+  "pluginVersion": "3.2.1"
 }

@@ -29,6 +29,7 @@ def test_unmodified_data_passes():
     ('guid', 'wrong catalog GUID'),
     ('assembly', 'wrong assembly identity'),
     ('version', 'wrong/missing BepInPlugin version'),
+    ('translated_version', 'installed version differs in translation'),
     ('helper', 'wrong display helper identity'),
     ('helper_null', '$.codeAssembly'),
     ('helper_empty', '$.codeAssembly'),
@@ -76,7 +77,7 @@ def test_real_data_mutation_is_detected(tmp_path, mutation, diagnostic):
         name = 'ConditionalConfigSync'
     elif mutation.startswith('idol_'):
         name = 'Valheim'
-    elif mutation.startswith('composed_item'):
+    elif mutation.startswith('composed_item') or mutation == 'translated_version':
         name = 'More_World_Locations_AIO'
     elif mutation.startswith('composed_'):
         name = 'DynamicStorageMaterials'
@@ -88,6 +89,10 @@ def test_real_data_mutation_is_detected(tmp_path, mutation, diagnostic):
         data['assembly'] = 'Deliberately.Wrong.Assembly'
     elif mutation == 'version':
         data['pluginVersion'] = '99.0.0'
+    elif mutation == 'translated_version':
+        values = next(rule['values'] for rule in data['literals'] if any(' Installed: ' in en for en in rule['values']))
+        key = next(en for en in values if ' Installed: ' in en)
+        values[key] = 'Установлена версия 99.0.0'
     elif mutation == 'helper':
         data['codeAssembly'] = 'Deliberately.Wrong.Helper'
     elif mutation == 'helper_null':
@@ -185,12 +190,16 @@ def test_incomplete_catalogs_with_evidence_keep_structured_report(tmp_path, modu
     assert 'Traceback' not in process.stderr
 
 
-@pytest.mark.parametrize('native_change', [None, 'wrong_value', 'missing_key', 'unexpected_key'])
-def test_caption_resource_comparison_keeps_native_words_and_excludes_only_aliases(native_change):
+@pytest.mark.parametrize('native_change', [None, 'wrong_value', 'missing_key', 'unexpected_key', 'wrong_cart', 'missing_cart'])
+def test_game_words_match_both_resources_and_exclude_only_aliases(native_change, tmp_path):
     spec = importlib.util.spec_from_file_location('tolmach_validator', ROOT / 'tools/validate.py')
     validator = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(validator)
-    resource = {'caption_groaning': 'groans', 'sfx_arrow_hit': 'Arrow hits'}
+    captions = tmp_path / 'localization_captions.csv'
+    captions.write_text(',English,Russian\ncaption_groaning,groans,\nsfx_arrow_hit,Arrow hits,\n', encoding='utf-8')
+    base = tmp_path / 'localization.csv'
+    base.write_text(',English,Russian\nmsg_cart_use,Use,\nother,Not a caption,\n', encoding='utf-8')
+    resource = {'caption_groaning': 'groans', 'sfx_arrow_hit': 'Arrow hits', 'msg_cart_use': 'Use'}
     module = {
         'englishWords': dict(resource, tolmach_idol_0_weapon='Wooden weapon idol'),
         'nameAliases': {
@@ -203,4 +212,9 @@ def test_caption_resource_comparison_keeps_native_words_and_excludes_only_aliase
         del module['englishWords']['sfx_arrow_hit']
     elif native_change == 'unexpected_key':
         module['englishWords']['unexpected_caption'] = 'Unexpected caption'
-    assert (validator.native_caption_words(module) == resource) is (native_change is None)
+    elif native_change == 'wrong_cart':
+        module['englishWords']['msg_cart_use'] = 'Wrong'
+    elif native_change == 'missing_cart':
+        del module['englishWords']['msg_cart_use']
+    validator.check_game_words(module, captions, base)
+    assert bool(validator.errors) is (native_change is not None)

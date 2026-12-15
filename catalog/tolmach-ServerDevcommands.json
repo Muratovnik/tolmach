@@ -1,8 +1,8 @@
 {
   "id": "ServerDevcommands",
   "package": "JereKuusela-Server_devcommands",
-  "version": "1.115.0",
-  "pluginVersion": "1.115",
+  "version": "1.116.0",
+  "pluginVersion": "1.116",
   "assembly": "ServerDevcommands",
   "guids": [
     "server_devcommands"
@@ -71,16 +71,17 @@
     }
   ],
   "sourceFiles": [
-    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.115.0/ServerDevcommands/ServerDevcommands/ServerDevcommands.cs",
-    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.115.0/ServerDevcommands/ServerDevcommands/Helper.cs",
-    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.115.0/ServerDevcommands/ServerDevcommands/UndoManager.cs",
-    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.115.0/ServerDevcommands/ServerDevcommands/Minimap_ShowPos.cs",
-    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.115.0/ServerDevcommands/ServerDevcommands/Admin.cs",
-    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.115.0/ServerDevcommands/Service/Selector.cs",
-    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.115.0/ServerDevcommands.ldstr.il"
+    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/ServerDevcommands/ServerDevcommands.cs",
+    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/ServerDevcommands/Helper.cs",
+    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/ServerDevcommands/UndoManager.cs",
+    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/ServerDevcommands/Minimap_ShowPos.cs",
+    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/ServerDevcommands/Admin.cs",
+    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands/Service/Selector.cs",
+    "source-evidence/profile-updates/JereKuusela-Server_devcommands-1.116.0/ServerDevcommands.ldstr.il"
   ],
   "notes": [
     "English is hard-coded in ServerDevcommands.dll. Helper.AddMessage/AddError show command results as center-screen messages; the literals cover the error prefix, undo/redo messages of the Infinity Hammer undo keys, selector errors of hammer selection and the zone/distance lines added to the large map.",
-    "Console help and console-only output of the admin commands are left in English in this pass."
+    "Console help and console-only output of the admin commands are left in English in this pass.",
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ]
 }

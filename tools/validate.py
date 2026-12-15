@@ -137,9 +137,22 @@ def fixture_data_checks(modules: list[dict]) -> None:
         check(case.get('module') in ids, 'Regression fixture references an unknown module')
         check(isinstance(case.get('source'), str) and isinstance(case.get('expected'), str), 'Invalid regression fixture strings')
 
-def native_caption_words(module: dict) -> dict[str, str]:
+def english_table(path: Path) -> dict[str, str]:
+    with path.open(encoding='utf-8-sig', newline='') as stream:
+        rows = csv.reader(stream)
+        column = next(rows).index('English')
+        return {r[0]: r[column] for r in rows if len(r) > column and r[0] and not r[0].startswith('//')}
+
+
+def check_game_words(module: dict, captions: Path, base: Path) -> None:
     aliases = {key[1:] for key in module.get('nameAliases', {}).values()}
-    return {key: value for key, value in module['englishWords'].items() if key not in aliases}
+    native = {key: value for key, value in module['englishWords'].items() if key not in aliases}
+    expected = english_table(captions)
+    # The cart prompt comes from the main table. All sound captions must still match exactly.
+    cart = english_table(base).get('msg_cart_use')
+    check(bool(cart), 'Valheim: cart prompt missing from game table')
+    expected['msg_cart_use'] = cart
+    check(native == expected, 'Valheim: game captions and cart prompt not exactly represented')
 
 
 def evidence_checks(evidence: Path, modules: list[dict]) -> None:
@@ -148,19 +161,25 @@ def evidence_checks(evidence: Path, modules: list[dict]) -> None:
     # the audit saw with Russian (often from another pack) may have modules as well.
     gaps = {r['fullName'] for r in coverage['rows'] if r['status'] in ('missing', 'partial')}
     provenance = load(ROOT / 'PROVENANCE.json')
-    # A module rebound to a newer installed version keeps the archived version it replaces.
+    # Keep the original archive identity across upgrades, even for packages with native Russian.
+    packages = {r['fullName'].rsplit('-', 1)[0]: r['fullName'] for r in coverage['rows']}
+    for row in provenance['modules']:
+        if 'archived_version' in row and row['package'] in packages:
+            check(row['package'] + '-' + row['archived_version'] == packages[row['package']],
+                  row['id'] + ': archived version differs from original coverage')
     archived = {r['package'] + '-' + r['archived_version'] for r in provenance['modules'] if 'archived_version' in r}
     uncovered = gaps - {m['package'] + '-' + m['version'] for m in modules} - archived
     check(not uncovered, 'Archive audit gaps without a module: ' + ', '.join(sorted(uncovered)))
     for m in modules:
         for relative in m['sourceFiles']:
             check((evidence / relative).is_file(), m['id'] + ': missing evidence ' + relative)
-            if relative.endswith('localization_captions.csv') and (evidence / relative).is_file():
-                with (evidence / relative).open(encoding='utf-8-sig', newline='') as stream:
-                    rows = list(csv.reader(stream))
-                column = rows[0].index('English')
-                english = {r[0]: r[column] for r in rows[1:] if r and r[0] and not r[0].startswith('//') and len(r) > column}
-                check(native_caption_words(m) == english, m['id'] + ': game caption table not exactly represented')
+        if m['id'] == 'Valheim':
+            resources = {Path(p).name: evidence / p for p in m['sourceFiles']}
+            tables = ('localization_captions.csv', 'localization.csv')
+            if all(name in resources and resources[name].is_file() for name in tables):
+                check_game_words(m, *(resources[name] for name in tables))
+            else:
+                check(False, 'Valheim: missing game localization tables')
     expert = next(m for m in modules if m['id'] == 'ExpertExplorer')
     expert_english = {}
     for path in (evidence / 'packages/MilkMediaProductions-ExpertExplorer/plugins').glob('*.English.json'):
@@ -294,6 +313,10 @@ def main() -> int:
         counts['explicit_literals'] += sum(len(rule['values']) for rule in m.get('literals', []))
         counts['config_texts'] += sum(len(rule['values']) for rule in m.get('configTexts', []))
         for en, ru in pairs:
+            installed = re.search(r'\bInstalled: (\d+\.\d+\.\d+)\b', en)
+            if installed:
+                check(installed[1] in re.findall(r'\b\d+\.\d+\.\d+\b', ru),
+                      name + ': installed version differs in translation: ' + repr(en))
             check(collections.Counter(TOKEN.findall(en)) == collections.Counter(TOKEN.findall(ru)), name + ': placeholder/markup mismatch: ' + repr(en))
             check(re.findall(r'</?[^>\n]+>', en) == re.findall(r'</?[^>\n]+>', ru), name + ': markup order mismatch: ' + repr(en))
         for p in m['patterns'] + m.get('rawPatterns', []) + composed_patterns:

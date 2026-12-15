@@ -35,6 +35,22 @@
       "UnityEngine.GameObject",
       false,
       "assembly_valheim.dll"
+    ],
+    [
+      "Plant",
+      "GetHoverText",
+      [],
+      "System.String",
+      false,
+      "assembly_valheim.dll"
+    ],
+    [
+      "Pickable",
+      "GetHoverText",
+      [],
+      "System.String",
+      false,
+      "assembly_valheim.dll"
     ]
   ],
   "fields": [

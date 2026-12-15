@@ -17,7 +17,7 @@
 
 ## English overview
 
-Tolmach is a client-side Russian translation pack for Valheim mods and the base game's sound subtitles. The maintainer updates the translation catalogs and adapts how Tolmach finds and applies text when mods change. The [coverage table](docs/COVERAGE.md) lists the versions checked and the screens or messages covered for each mod. Other versions may work with the same translations, but changed or newly added text can stay in English. See the [installation guide in Russian](docs/INSTALLATION.md) for setup and troubleshooting.
+Tolmach is a client-side Russian translation pack for Valheim mods and the base game's sound subtitles. [Nikolai Muratov](https://github.com/Muratovnik) maintains Tolmach. He updates the translation catalogs and adapts how Tolmach finds and applies text when mods change. The [coverage table](docs/COVERAGE.md) lists the versions checked and the screens or messages covered for each mod. Other versions may work with the same translations, but changed or newly added text can stay in English. See the [installation guide in Russian](docs/INSTALLATION.md) for setup and troubleshooting.
 
 **Maintenance example.** On a clean profile, a mod's translation setter could initialize Valheim's localization before the game was ready. The [fix](https://github.com/Muratovnik/tolmach/commit/e5eed5e6387b6e11292fcc905e8aa5238fde2ade) delays the setter until the game has built its localization table. The [regression test](https://github.com/Muratovnik/tolmach/blob/e5eed5e6387b6e11292fcc905e8aa5238fde2ade/tests/HarmonyTests.cs#L738-L764) checks that early registration leaves initialization to the game and that the Russian text is available after refresh. The fix shipped in [v0.13.1 on GitHub](https://github.com/Muratovnik/tolmach/releases/tag/v0.13.1).
 
@@ -26,7 +26,7 @@ Tolmach is a client-side Russian translation pack for Valheim mods and the base 
 Tolmach переводит интерфейс, подсказки, сообщения, названия предметов, существ и навыков у поддерживаемых модов. Для одних модов он дополняет встроенный русский, для других переводит отдельные окна или только сообщения о версиях. [Покрытие по модам](docs/COVERAGE.md) помогает выбрать пакет по нужному вам экрану, а не по общему числу модов.
 
 - Использовать перевод без обязательной установки другого русификатора.
-- Получить русские звуковые субтитры Valheim и исправленные названия идолов.
+- Получить русские звуковые субтитры Valheim и полные русские названия идолов.
 - Отключить перевод отдельного мода или стандартных подписей карты в [настройках](package/README.md#настройки).
 
 Tolmach меняет отображение текста. Сохранения, рецепты и значения настроек других модов не переписываются; существующий русский обычно сохраняется. Исключения и границы перевода указаны в [покрытии](docs/COVERAGE.md#исключения-и-ограничения).

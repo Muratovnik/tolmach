@@ -1,8 +1,8 @@
 {
   "id": "NetworkPerformanceSystem",
   "package": "MidnightMods-NetworkPerformanceSystem",
-  "version": "1.18.0",
-  "pluginVersion": "1.18.0",
+  "version": "1.18.2",
+  "pluginVersion": "1.18.2",
   "assembly": "NetworkPerformanceSystem",
   "guids": [
     "MidnightsFX.NetworkPerformanceSystem"
@@ -21,7 +21,8 @@
       "method": "Warn",
       "values": {
         "Lost contact with the server - reconnecting ({0:F0}s)": "Потеряна связь с сервером — переподключение ({0:F0} с)",
-        "The host's game is in the background - waiting for it ({0:F0}s)": "Игра хоста в фоновом режиме — ожидание ({0:F0} с)"
+        "The host's game is in the background - waiting for it ({0:F0}s)": "Игра хоста в фоновом режиме — ожидание ({0:F0} с)",
+        "The host's game is in the background - waiting for it": "Игра хоста в фоновом режиме — ожидание"
       }
     },
     {
@@ -43,14 +44,14 @@
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.0/NetworkPerformanceSystem.Patches/GhostWatchdogPatches.cs",
-    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.0/NetworkPerformanceSystem.Runtime/GhostWatchdog.cs",
-    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.0/NetworkPerformanceSystem/NetworkPerformanceSystem.cs",
-    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.0/il/NetworkPerformanceSystem.il"
+    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.2/NetworkPerformanceSystem.Patches/GhostWatchdogPatches.cs",
+    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.2/NetworkPerformanceSystem.Runtime/GhostWatchdog.cs",
+    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.2/NetworkPerformanceSystem/NetworkPerformanceSystem.cs",
+    "source-evidence/profile-updates/MidnightMods-NetworkPerformanceSystem-1.18.2/il/NetworkPerformanceSystem.il"
   ],
   "notes": [
     "English is hard-coded in GhostWatchdog: Warn, Recover and Trip show center MessageHud messages, and Trip stores PendingReason, which GhostWatchdogPatches writes into FejdStartup.m_connectionFailedError.",
     "Log lines in the same methods, the debug overlay (OnGUI) and the nps_stats console diagnostics stay English.",
-    "Пакет текущего профиля проверен 2026-10-20 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Игровая приёмка относится к общей квитанции выпуска."
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ]
 }

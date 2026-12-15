@@ -1,7 +1,7 @@
 {
   "id": "WackysDatabase",
   "package": "WackyMole-WackysDatabase",
-  "version": "2.5.40",
+  "version": "2.6.15",
   "assembly": "WackysDatabase",
   "guids": [
     "WackyMole.WackysDatabase"
@@ -70,20 +70,20 @@
     }
   ],
   "sourceFiles": [
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.5.40/ServerSync/VersionCheck.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.5.40/wackydatabase.OBJimporter/HandleData.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.5.40/wackydatabase.Startup/Startup.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.5.40/wackydatabase/WMRecipeCust.cs",
-    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.5.40/il/WackysDatabase.il"
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/ServerSync/VersionCheck.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/wackydatabase.OBJimporter/HandleData.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/wackydatabase.Startup/Startup.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/wackydatabase/WMRecipeCust.cs",
+    "source-evidence/profile-updates/WackyMole-WackysDatabase-2.6.15/il/WackysDatabase.il"
   ],
   "notes": [
     "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен.",
     "AssetSync HUD messages and connection errors are translated only at display boundaries. RPC payloads, ClientMSG control checks, logs, commands, arbitrary user YAML and configuration descriptions retain upstream text. Captured names, paths, versions and peer IDs stay opaque.",
-    "Пакет текущего профиля проверен 2026-10-20 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Игровая приёмка относится к общей квитанции выпуска."
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "namespaces": [
     "wackydatabase",
     "ServerSync"
   ],
-  "pluginVersion": "2.5.40"
+  "pluginVersion": "2.6.15"
 }

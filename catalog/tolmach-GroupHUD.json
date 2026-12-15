@@ -1,8 +1,8 @@
 {
   "id": "GroupHUD",
   "package": "Mobrin-GroupHUD",
-  "version": "0.66.0",
-  "pluginVersion": "0.66.0",
+  "version": "0.68.0",
+  "pluginVersion": "0.68.0",
   "assembly": "GroupHUD",
   "guids": [
     "mobrin.grouphud"
@@ -18,53 +18,43 @@
   "literals": [
     {
       "type": "GroupHUD.GroupHUDPlugin",
-      "method": "ShowViewNotice",
-      "values": {
-        "GroupHUD while playing: {0}": "GroupHUD во время игры: {0}"
-      }
-    },
-    {
-      "type": "GroupHUD.GroupHUDPlugin",
-      "method": "LevelHint",
-      "values": {
-        "not set": "не задана",
-        "Now: {0} – also while playing (key {1})": "Сейчас: {0} – действует и во время игры (клавиша {1})",
-        "Your own card shows your effects in the inventory (vanilla effects are hidden there)": "Ваша карточка показывает ваши эффекты и в инвентаре (стандартные эффекты игры там скрыты)",
-        "While playing, food/effects pop up briefly when something happens (AutoShow)": "Во время игры еда и эффекты ненадолго появляются, когда что-то происходит (AutoShow)",
-        "Not enough room while playing: only bars there": "Во время игры не хватает места: там только полосы"
-      }
-    },
-    {
-      "type": "GroupHUD.GroupHUDPlugin",
-      "method": "OnPartyCommand",
-      "values": {
-        "Demo: {0} test cards (only visible to you). Turn off: /party demo off": "Демо: тестовых карточек — {0} (видны только вам). Выключить: /party demo off",
-        "Demo off.": "Демо выключено."
-      }
-    },
-    {
-      "type": "GroupHUD.GroupHUDPlugin",
-      "method": "OnGroupChatCommand",
-      "values": {
-        "Group chat: /p <message>": "Групповой чат: /p <message>"
-      }
-    },
-    {
-      "type": "GroupHUD.GroupHUDPlugin",
       "method": "FoodTooltip",
       "values": {
         "\n$item_food_regen: <color={1}>{0} hp/tick</color>": "\n$item_food_regen: <color={1}>{0} ОЗ/тик</color>"
+      }
+    },
+    {
+      "type": "GroupHUD.GroupHUDPlugin",
+      "method": "NoSignalText",
+      "values": {
+        " s": " с",
+        " min": " мин"
+      }
+    },
+    {
+      "type": "GroupHUD.GroupHUDPlugin",
+      "method": "DrawPings",
+      "values": {
+        " m": " м"
+      }
+    },
+    {
+      "type": "GroupHUD.GroupHUDPlugin",
+      "method": "RegisterCommands",
+      "values": {
+        "GroupHUD: same as /group": "GroupHUD: то же, что /group",
+        "GroupHUD: p <message> – chat with your group, no matter how far away": "GroupHUD: p <message> — отправить сообщение группе на любом расстоянии"
       }
     }
   ],
   "prefabs": [],
   "sourceFiles": [
-    "source-evidence/profile-updates/Mobrin-GroupHUD-0.66.0/GroupHUD/GroupHUD/GroupHUDPlugin.cs",
-    "source-evidence/profile-updates/Mobrin-GroupHUD-0.66.0/il/GroupHUD.il"
+    "source-evidence/profile-updates/Mobrin-GroupHUD-0.68.0/GroupHUD/GroupHUD/GroupHUDPlugin.cs",
+    "source-evidence/profile-updates/Mobrin-GroupHUD-0.68.0/il/GroupHUD.il"
   ],
   "notes": [
-    "The mod has its own Russian table (TrBuiltIn[ru], keyed by TrKeys); this catalog only covers text that 0.66.0 sends through Tr/T without a table entry.",
-    "Each literal is replaced in the one method that contains it: with the English key replaced by Russian, Tr finds no table entry and returns the argument unchanged."
+    "GroupHUD 0.68.0 translates its own Tr/T keys, including /group demo and group chat. Keep native text and command syntax. Only unlocalized help, units and food details need display rules.",
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "composed": [
     {

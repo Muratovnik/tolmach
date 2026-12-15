@@ -1,7 +1,7 @@
 {
   "id": "Norsemen",
   "package": "SephrinMods-VikingNPC_Continued",
-  "version": "0.4.1",
+  "version": "0.4.4",
   "assembly": "Norsemen",
   "guids": [
     "RustyMods.Norsemen"
@@ -154,18 +154,19 @@
   "prefabs": [],
   "sourceFiles": [
     "profile/BepInEx/config/Norsemen/RandomTalks.yml",
-    "source-evidence/localization/d/SephrinMods-VikingNPC_Continued-proj/Norsemen.translations.English.yml",
-    "source-evidence/localization/d/SephrinMods-VikingNPC_Continued-proj/Norsemen/NorsemenPlugin.cs",
-    "source-evidence/profile-updates/SephrinMods-VikingNPC_Continued-0.4.1/Norsemen.Files.Names.yml"
+    "source-evidence/profile-updates/SephrinMods-VikingNPC_Continued-0.4.4/Norsemen.translations.English.yml",
+    "source-evidence/profile-updates/SephrinMods-VikingNPC_Continued-0.4.4/Norsemen/NorsemenPlugin.cs",
+    "source-evidence/profile-updates/SephrinMods-VikingNPC_Continued-0.4.4/Norsemen.Files.Names.yml"
   ],
   "notes": [
     "version — версия пакета Gale; pluginVersion и assembly — метаданные приложенной декомпиляции. Игровой запуск не выполнен.",
-    "Имена npcNames сверены с embedded Norsemen.Files.Names.yml точной DLL 0.4.1; словарь применяется только к именам NPC через профильный адаптер, без глобальных rawTexts. Пользовательские списки имен вне словаря не переводятся."
+    "Имена npcNames сверены с embedded Norsemen.Files.Names.yml точной DLL 0.4.1; словарь применяется только к именам NPC через профильный адаптер, без глобальных rawTexts. Пользовательские списки имен вне словаря не переводятся.",
+    "Пакет текущего профиля проверен 2026-12-15 по точной установленной DLL и декомпиляции; версия пакета и BepInPlugin сверены отдельно. Поведение в игре проверяется отдельно."
   ],
   "namespaces": [
     "Norsemen"
   ],
-  "pluginVersion": "0.4.1",
+  "pluginVersion": "0.4.4",
   "terms": {
     "npcNames": {
       "Ragnar": "Рагнар",
