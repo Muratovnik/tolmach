@@ -1,5 +1,21 @@
 # Изменения
 
+## [0.14.0](https://github.com/Muratovnik/tolmach/compare/v0.13.1...v0.14.0) (2026-12-15)
+
+### Highlights
+
+Каталоги сверены с Valheim 1.0.32 и 26 обновлёнными модами. В Fertilizer переведены подсказки для ягод и роста лозы. GroupHUD использует свой русский перевод карточек и команд. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
+
+### Features
+
+- **Fertilizer:** добавлены строки «Рост» и «Ягоды» с названием костной муки. Обновлены ключи подкормки и сообщения «Уже подкормлено». ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
+- **Интерфейс:** переведены единицы времени и расстояния в GroupHUD, описание сочетаний клавиш в Configuration Manager и ожидание свёрнутой игры хоста без таймера в Network Performance System. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
+
+### Bug Fixes
+
+- При повторной загрузке словаря Tolmach восстанавливает недостающие описание навыка Fermenting и подписи кнопок Q, S и R в Quick Stack. Уже заданные переводы сохраняются. ([4eaa7c0](https://github.com/Muratovnik/tolmach/commit/4eaa7c0ecc0a4b3746eb2958d52e01ba610df989))
+- Обновлены привязки сообщений Adventure Backpacks и Infinity Hammer, кнопки сброса настроек и версий в предупреждениях Warfare и More World Locations. Убраны правила для отсутствующего в новой версии святилища испытаний. ([50ea536](https://github.com/Muratovnik/tolmach/commit/50ea536dbf4d83756aac8567dd6da04cbad80f5c))
+
 ## [0.13.1](https://github.com/Muratovnik/tolmach/compare/v0.13.0...v0.13.1) (2026-12-13)
 
 ### Highlights
