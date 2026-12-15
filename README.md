@@ -8,12 +8,18 @@
 
 [![Release](https://img.shields.io/github/v/release/Muratovnik/tolmach?style=flat-square&color=blue)](https://github.com/Muratovnik/tolmach/releases)
 [![GitHub downloads](https://img.shields.io/github/downloads/Muratovnik/tolmach/total?style=flat-square&color=blue&label=GitHub%20downloads)](https://github.com/Muratovnik/tolmach/releases)
-[![109 mods](https://img.shields.io/badge/mods-109-8b5a2b?style=flat-square)](docs/COVERAGE.md)
+[![Thunderstore downloads](https://img.shields.io/thunderstore/dt/Muratovnik/Tolmach?style=flat-square&color=blue&label=Thunderstore%20downloads)](https://thunderstore.io/c/valheim/p/Muratovnik/Tolmach/versions/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 
 [Что переведено](docs/COVERAGE.md) · [Установка](#установка) · [Документация](#документация) · [Сообщить об ошибке](https://github.com/Muratovnik/tolmach/issues/new)
 
 </div>
+
+## English overview
+
+Tolmach is a client-side Russian translation pack for Valheim mods and the base game's sound subtitles. The maintainer updates the translation catalogs and adapts how Tolmach finds and applies text when mods change. The [coverage table](docs/COVERAGE.md) lists the versions checked and the screens or messages covered for each mod. Other versions may work with the same translations, but changed or newly added text can stay in English. See the [installation guide in Russian](docs/INSTALLATION.md) for setup and troubleshooting.
+
+**Maintenance example.** On a clean profile, a mod's translation setter could initialize Valheim's localization before the game was ready. The [fix](https://github.com/Muratovnik/tolmach/commit/e5eed5e6387b6e11292fcc905e8aa5238fde2ade) delays the setter until the game has built its localization table. The [regression test](https://github.com/Muratovnik/tolmach/blob/e5eed5e6387b6e11292fcc905e8aa5238fde2ade/tests/HarmonyTests.cs#L738-L764) checks that early registration leaves initialization to the game and that the Russian text is available after refresh. The fix shipped in [v0.13.1 on GitHub](https://github.com/Muratovnik/tolmach/releases/tag/v0.13.1).
 
 ## Возможности
 
