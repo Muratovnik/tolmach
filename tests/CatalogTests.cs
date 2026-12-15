@@ -255,6 +255,19 @@ namespace Tolmach.Tests
             }
             finally { File.Delete(scratch); }
         }
+#if !DEBUG
+        [Test]
+        public void ReleaseSymbolsUseAPortablePath()
+        {
+            using (var module = Mono.Cecil.ModuleDefinition.ReadModule(typeof(TextEngine).Assembly.Location))
+            {
+                var record = module.GetDebugHeader().Entries.Single(e => e.Directory.Type == Mono.Cecil.Cil.ImageDebugType.CodeView);
+                // RSDS, GUID and age precede the zero-terminated UTF-8 symbol path.
+                var path = System.Text.Encoding.UTF8.GetString(record.Data, 24, record.Data.Length - 24).TrimEnd('\0');
+                Assert.That(path.Replace('\\', '/'), Does.Match(@"^(?:/_\d*/(?:[^/]+/)*)?Tolmach\.pdb$"));
+            }
+        }
+#endif
         [Test]
         public void MetadataAndAssemblyVersionAgree()
         {

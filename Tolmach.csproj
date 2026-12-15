@@ -21,6 +21,17 @@
     <DebugType>portable</DebugType>
     <PlatformTarget>AnyCPU</PlatformTarget>
   </PropertyGroup>
+  <!-- The release snapshot has no Git checkout. Keep its portable symbols and
+       assembly metadata identical to the ones built in a working copy. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <DeterministicSourcePaths>true</DeterministicSourcePaths>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(Configuration)' == 'Release'">
+    <!-- The per-build output can be nested under the project. Map it first. -->
+    <SourceRoot Include="$([MSBuild]::EnsureTrailingSlash('$(ArtifactsPath)'))" Condition="'$(ArtifactsPath)' != ''" />
+    <SourceRoot Include="$(MSBuildProjectDirectory)/" />
+  </ItemGroup>
   <Import Project="build/RuntimeReferences.props" />
   <ItemGroup>
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
