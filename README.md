@@ -17,33 +17,28 @@
 
 ## English overview
 
-Tolmach is a client-side Russian translation pack for Valheim mods and the base game's sound subtitles. [Nikolai Muratov](https://github.com/Muratovnik) maintains Tolmach. He updates the translation catalogs and adapts how Tolmach finds and applies text when mods change. The [coverage table](docs/COVERAGE.md) lists the versions checked and the screens or messages covered for each mod. Other versions may work with the same translations, but changed or newly added text can stay in English. See the [installation guide in Russian](docs/INSTALLATION.md) for setup and troubleshooting.
-
-**Maintenance example.** On a clean profile, a mod's translation setter could initialize Valheim's localization before the game was ready. The [fix](https://github.com/Muratovnik/tolmach/commit/e5eed5e6387b6e11292fcc905e8aa5238fde2ade) delays the setter until the game has built its localization table. The [regression test](https://github.com/Muratovnik/tolmach/blob/e5eed5e6387b6e11292fcc905e8aa5238fde2ade/tests/HarmonyTests.cs#L738-L764) checks that early registration leaves initialization to the game and that the Russian text is available after refresh. The fix shipped in [v0.13.1 on GitHub](https://github.com/Muratovnik/tolmach/releases/tag/v0.13.1).
+Tolmach is a client-side Russian translation pack for Valheim mods and the base game's sound subtitles. Check the [coverage table](docs/COVERAGE.md) for translated screens and tested mod versions, or see the [installation guide in Russian](docs/INSTALLATION.md). Tolmach is maintained by Nikolai Muratov.
 
 ## Возможности
 
-Tolmach переводит интерфейс, подсказки, сообщения, названия предметов, существ и навыков у поддерживаемых модов. Для одних модов он дополняет встроенный русский, для других переводит отдельные окна или только сообщения о версиях. [Покрытие по модам](docs/COVERAGE.md) помогает выбрать пакет по нужному вам экрану, а не по общему числу модов.
+Tolmach переводит интерфейс, подсказки, сообщения и названия в поддерживаемых модах. Например, в Equipment and Quick Slots слоты **Shoulders** и **Trinket** подписаны **«Плечи»** и **«Оберег»**. Для самой Valheim пакет добавляет русские звуковые субтитры и полные русские названия идолов. Если у мода уже есть русский перевод, Tolmach обычно дополняет его.
 
-- Использовать перевод без обязательной установки другого русификатора.
-- Получить русские звуковые субтитры Valheim и полные русские названия идолов.
-- Отключить перевод отдельного мода или стандартных подписей карты в [настройках](package/README.md#настройки).
-
-Tolmach меняет отображение текста. Сохранения, рецепты и значения настроек других модов не переписываются; существующий русский обычно сохраняется. Исключения и границы перевода указаны в [покрытии](docs/COVERAGE.md#исключения-и-ограничения).
+В [таблице покрытия](docs/COVERAGE.md) указаны проверенные версии модов и переведённые разделы. В других версиях новые или изменённые строки могут остаться на английском.
 
 ## Установка
 
-Установите Tolmach из каталога Gale или r2modman в свой профиль Valheim. Менеджер также установит BepInExPack_Valheim и JsonDotNET. Tolmach нужен у игрока; устанавливать его на сервер не требуется. Переводимые моды устанавливаются отдельно — пакет не добавляет их в профиль.
+- **Gale или r2modman.** Найдите Tolmach в каталоге и установите в свой профиль Valheim. Менеджер установит BepInExPack_Valheim и JsonDotNET.
+- **ZIP с GitHub.** Скачайте пакет из [релизов](https://github.com/Muratovnik/tolmach/releases) и следуйте [инструкции по импорту или ручной установке](docs/INSTALLATION.md#установка-из-архива).
 
-Для ZIP из [релизов GitHub](https://github.com/Muratovnik/tolmach/releases), ручной установки и удаления используйте [инструкцию](docs/INSTALLATION.md). Перед обновлением закройте игру.
+Tolmach нужен только у игрока. Переводимые моды устанавливаются отдельно. Перед обновлением закройте игру.
 
 ## Первый запуск
 
-1. Убедитесь, что Tolmach и нужный вам мод включены в одном профиле.
-2. Запустите игру через этот профиль, выберите русский язык и перезапустите игру после смены языка.
-3. Откройте поддерживаемое окно или подсказку из [таблицы покрытия](docs/COVERAGE.md). Перевод применяется автоматически; отдельно включать его в игре не нужно.
+1. Запустите Valheim из профиля, где включены Tolmach и нужный вам мод.
+2. Выберите русский язык в настройках Valheim. Если сменили язык, перезапустите игру.
+3. Откройте экран из [таблицы покрытия](docs/COVERAGE.md). Например, с Equipment and Quick Slots проверьте подписи слотов **«Плечи»** и **«Оберег»** в инвентаре.
 
-Если текст остался английским, проверьте нужный экран и версию мода по таблице, затем воспользуйтесь [диагностикой](docs/INSTALLATION.md#диагностика). Наличие мода в списке не означает перевод каждого его окна.
+Перевод применяется автоматически. Если текст остался английским, сверьте версию мода и нужный экран с таблицей, затем откройте [диагностику](docs/INSTALLATION.md#диагностика).
 
 ## Документация
 
@@ -62,11 +57,9 @@ Tolmach меняет отображение текста. Сохранения, 
 
 ## Ограничения
 
-На других версиях модов Tolmach пробует известные строки: новая или изменённая фраза может остаться английской. Имена консольных команд, технические идентификаторы и произвольные пользовательские конфиги не переводятся. Интерфейс Configuration Manager переведён; разделы и параметры других модов в F1 обычно остаются исходными, кроме поддерживаемых настроек Creature Level and Loot Control.
+Tolmach меняет отображаемый текст. Сохранения, рецепты и настройки других модов остаются прежними. Консольные команды, технические идентификаторы и произвольные значения в конфигурациях не переводятся. В Configuration Manager переведён сам интерфейс, а среди параметров модов — поддерживаемые настройки Creature Level and Loot Control.
 
-Точная фраза может совпасть с пользовательской надписью и отображаться переведённой, хотя сохранённое значение не меняется. Перевод стандартных меток карты можно отключить. Шаблоны имён Humanoid Randomizer применяются к объектам этого мода; заданное игроком имя питомца сохраняется.
-
-После смены языка нужен перезапуск: часть текстов создаётся при запуске. Некоторые сообщения CLLC другие участники видят на языке отправителя. Ошибки игровой логики сторонних модов Tolmach не исправляет.
+Стандартные метки карты и перевод отдельных модов можно отключить в [настройках Tolmach](package/README.md#настройки). Остальные особенности, включая совпадения с пользовательскими надписями и язык сообщений в сетевой игре, описаны в [таблице покрытия](docs/COVERAGE.md#исключения-и-ограничения).
 
 ## Участие в разработке
 
